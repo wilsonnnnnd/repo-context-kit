@@ -20,7 +20,7 @@ The repository is packaged for npm distribution.
 
 ## Package Metadata
 - name: repo-context-kit
-- version: 1.8.2
+- version: 1.8.5
 - module type: module
 - license: MIT
 - bin:

@@ -8,18 +8,14 @@ function hasFrontendStructure(structure) {
     );
 }
 
-function hasBackendStructure(structure) {
+function hasBackendRuntimeStructure(structure) {
     return structure.some((item) =>
         [
             "server/",
             "src/server/",
             "api/",
             "src/api/",
-            "services/",
-            "src/services/",
             "prisma/",
-            "config/",
-            "src/config/",
         ].includes(item.label),
     );
 }
@@ -136,14 +132,25 @@ export function detectRiskAreas(projectType, structure, sharedUi) {
         );
     }
 
-    if (hasBackendStructure(structure)) {
+    if (
+        projectType === PROJECT_TYPES.BACKEND_APP ||
+        projectType === PROJECT_TYPES.FULLSTACK_APP ||
+        hasPythonProjectFile() ||
+        hasBackendRuntimeStructure(structure)
+    ) {
         risks.push("API routing changes can break request handling and integrations");
         risks.push(
             "service and business-logic changes can alter behavior across multiple endpoints",
         );
-        risks.push(
-            "shared config and environment changes can affect multiple runtime paths",
-        );
+        if (
+            structure.some((item) =>
+                ["config/", "src/config/", "server/", "src/server/", "api/", "src/api/"].includes(item.label),
+            )
+        ) {
+            risks.push(
+                "shared config and environment changes can affect multiple runtime paths",
+            );
+        }
     }
 
     if (exists("prisma/schema.prisma")) {

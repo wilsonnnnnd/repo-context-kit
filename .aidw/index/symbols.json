@@ -85,7 +85,7 @@
         "file": "bin/cli.js",
         "description": "Provides project scanning behavior.",
         "exported": true,
-        "updatedAt": "2026-05-25T14:37:13.167Z",
+        "updatedAt": "2026-05-25T14:53:39.039Z",
         "confidence": 0.8,
         "source": "regex"
     },
@@ -1115,7 +1115,7 @@
         "file": "src/scan/detectors/risk-areas.js",
         "description": "Detects project structure or package signals.",
         "exported": true,
-        "updatedAt": "2026-05-03T16:23:48.653Z",
+        "updatedAt": "2026-06-06T08:50:40.728Z",
         "confidence": 0.8,
         "source": "regex"
     },
@@ -1785,7 +1785,7 @@
         "file": "bin/cli.js",
         "description": "Provides project scanning behavior.",
         "exported": false,
-        "updatedAt": "2026-05-25T14:37:13.167Z",
+        "updatedAt": "2026-05-25T14:53:39.039Z",
         "confidence": 0.65,
         "source": "regex"
     },
@@ -1795,7 +1795,7 @@
         "file": "bin/cli.js",
         "description": "Provides project scanning behavior.",
         "exported": false,
-        "updatedAt": "2026-05-25T14:37:13.167Z",
+        "updatedAt": "2026-05-25T14:53:39.039Z",
         "confidence": 0.65,
         "source": "regex"
     },
@@ -1805,7 +1805,7 @@
         "file": "bin/cli.js",
         "description": "Provides project scanning behavior.",
         "exported": false,
-        "updatedAt": "2026-05-25T14:37:13.167Z",
+        "updatedAt": "2026-05-25T14:53:39.039Z",
         "confidence": 0.65,
         "source": "regex"
     },
@@ -1815,7 +1815,7 @@
         "file": "bin/cli.js",
         "description": "Provides project scanning behavior.",
         "exported": false,
-        "updatedAt": "2026-05-25T14:37:13.167Z",
+        "updatedAt": "2026-05-25T14:53:39.039Z",
         "confidence": 0.65,
         "source": "regex"
     },
@@ -1825,7 +1825,7 @@
         "file": "bin/cli.js",
         "description": "Provides project scanning behavior.",
         "exported": false,
-        "updatedAt": "2026-05-25T14:37:13.167Z",
+        "updatedAt": "2026-05-25T14:53:39.039Z",
         "confidence": 0.65,
         "source": "regex"
     },
@@ -1835,7 +1835,7 @@
         "file": "bin/cli.js",
         "description": "Provides project scanning behavior.",
         "exported": false,
-        "updatedAt": "2026-05-25T14:37:13.167Z",
+        "updatedAt": "2026-05-25T14:53:39.039Z",
         "confidence": 0.65,
         "source": "regex"
     },
@@ -1845,7 +1845,7 @@
         "file": "bin/cli.js",
         "description": "Provides project scanning behavior.",
         "exported": false,
-        "updatedAt": "2026-05-25T14:37:13.167Z",
+        "updatedAt": "2026-05-25T14:53:39.039Z",
         "confidence": 0.65,
         "source": "regex"
     },
@@ -1855,7 +1855,7 @@
         "file": "bin/cli.js",
         "description": "Provides project scanning behavior.",
         "exported": false,
-        "updatedAt": "2026-05-25T14:37:13.167Z",
+        "updatedAt": "2026-05-25T14:53:39.039Z",
         "confidence": 0.65,
         "source": "regex"
     },
@@ -1865,7 +1865,7 @@
         "file": "bin/cli.js",
         "description": "Provides project scanning behavior.",
         "exported": false,
-        "updatedAt": "2026-05-25T14:37:13.167Z",
+        "updatedAt": "2026-05-25T14:53:39.039Z",
         "confidence": 0.65,
         "source": "regex"
     },
@@ -4515,17 +4515,17 @@
         "file": "src/scan/detectors/risk-areas.js",
         "description": "Detects project structure or package signals.",
         "exported": false,
-        "updatedAt": "2026-05-03T16:23:48.653Z",
+        "updatedAt": "2026-06-06T08:50:40.728Z",
         "confidence": 0.65,
         "source": "regex"
     },
     {
-        "name": "hasBackendStructure",
+        "name": "hasBackendRuntimeStructure",
         "type": "function",
         "file": "src/scan/detectors/risk-areas.js",
         "description": "Provides project scanning behavior.",
         "exported": false,
-        "updatedAt": "2026-05-03T16:23:48.653Z",
+        "updatedAt": "2026-06-06T08:50:40.728Z",
         "confidence": 0.65,
         "source": "regex"
     },
@@ -4535,7 +4535,7 @@
         "file": "src/scan/detectors/risk-areas.js",
         "description": "Provides project scanning behavior.",
         "exported": false,
-        "updatedAt": "2026-05-03T16:23:48.653Z",
+        "updatedAt": "2026-06-06T08:50:40.728Z",
         "confidence": 0.65,
         "source": "regex"
     },
@@ -4545,7 +4545,7 @@
         "file": "src/scan/detectors/risk-areas.js",
         "description": "Provides project scanning behavior.",
         "exported": false,
-        "updatedAt": "2026-05-03T16:23:48.653Z",
+        "updatedAt": "2026-06-06T08:50:40.728Z",
         "confidence": 0.65,
         "source": "regex"
     },

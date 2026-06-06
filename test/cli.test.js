@@ -425,6 +425,44 @@ test("scan writes runtime/v1 JSON and core context/task commands remain usable",
     });
 });
 
+test("scan does not classify web app services as backend runtime risk", async () => {
+    await withTempProject(async () => {
+        await withMutedConsole(() => runInit());
+        writeFile(
+            "package.json",
+            JSON.stringify(
+                {
+                    name: "frontend-services",
+                    version: "0.0.0",
+                    type: "module",
+                    dependencies: {
+                        next: "^16.0.0",
+                        react: "^18.0.0",
+                        "react-dom": "^18.0.0",
+                    },
+                    devDependencies: {
+                        typescript: "^5.0.0",
+                    },
+                },
+                null,
+                4,
+            ) + "\n",
+        );
+        writeFile("app/page.tsx", "export default function Page() { return null; }\n");
+        writeFile("app/layout.tsx", "export default function Layout({ children }) { return children; }\n");
+        writeFile("services/publicHoliday.ts", "export function isHoliday() { return false; }\n");
+
+        await withMutedConsole(() => runScan());
+
+        const context = fs.readFileSync(path.resolve(".aidw/AI_project.md"), "utf-8");
+        assert.match(context, /## Project Type\s+- web-app/);
+        assert.match(context, /- services\/ -> business logic and service-layer modules/);
+        assert.doesNotMatch(context, /API routing changes can break request handling and integrations/);
+        assert.doesNotMatch(context, /service and business-logic changes can alter behavior across multiple endpoints/);
+        assert.doesNotMatch(context, /shared config and environment changes can affect multiple runtime paths/);
+    });
+});
+
 test("scan --plan is no longer a public CLI mode", async () => {
     await withTempProject(async () => {
         await withMutedConsole(() => runInit());
