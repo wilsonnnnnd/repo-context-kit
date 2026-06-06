@@ -1,10 +1,10 @@
 {
-    "generatedAt": "2026-06-06T08:51:00.717Z",
-    "totalFilesScanned": 97,
-    "indexedFiles": 67,
+    "generatedAt": "2026-06-06T09:05:03.026Z",
+    "totalFilesScanned": 107,
+    "indexedFiles": 77,
     "indexedSymbols": 500,
     "fileGroups": 14,
-    "packageJsonDigest": "fcff97dce12f2afa99a325a162b388c353f84b7806fdf6e2f4e4eb4db584557e",
+    "packageJsonDigest": "1e5080b52726aa2cc52b913af50244a828f1a0297bc738d5de16e63b8dd49b8b",
     "lockfileFingerprints": {
         "packageLock": {
             "path": "package-lock.json",

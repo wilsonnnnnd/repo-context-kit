@@ -21,7 +21,7 @@
     },
     {
         "path": "src/scan",
-        "fileCount": 18,
+        "fileCount": 21,
         "summary": "Project scanning, context validation, and index generation logic.",
         "keyFiles": [
             "src/scan/context.js",
@@ -41,12 +41,12 @@
     },
     {
         "path": "src/mcp",
-        "fileCount": 5,
+        "fileCount": 6,
         "summary": "Source modules for application behavior.",
         "keyFiles": [
+            "src/mcp/capabilities.js",
             "src/mcp/errors.js",
-            "src/mcp/server.js",
-            "src/mcp/spawn-cli.js"
+            "src/mcp/server.js"
         ]
     },
     {
@@ -103,11 +103,12 @@
     },
     {
         "path": "test",
-        "fileCount": 2,
+        "fileCount": 8,
         "summary": "Automated tests and regression coverage.",
         "keyFiles": [
+            "test/cli-surface.test.js",
             "test/cli.test.js",
-            "test/helpers.js"
+            "test/docs.test.js"
         ]
     },
     {

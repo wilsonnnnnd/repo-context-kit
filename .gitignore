@@ -1,5 +1,6 @@
 .tmp-scan-backend-test/
 .tmp-*.txt
+*.tgz
 node_modules/
 .aidw/confirmation-gate.json
 .aidw/context-loop.jsonl

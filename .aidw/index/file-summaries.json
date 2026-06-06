@@ -884,7 +884,7 @@
         "imports": [],
         "calls": [],
         "risks": [],
-        "updatedAt": "2026-06-06T08:51:00.656Z"
+        "updatedAt": "2026-06-06T08:54:38.427Z"
     },
     {
         "path": "README.md",
@@ -1493,6 +1493,45 @@
         "updatedAt": "2026-05-12T14:25:48.050Z"
     },
     {
+        "path": "src/mcp/capabilities.js",
+        "roleSummary": "Source module used by project scanning.",
+        "exports": [
+            {
+                "name": "assertCapabilityAllowed",
+                "type": "function"
+            },
+            {
+                "name": "buildMcpCapabilityPolicy",
+                "type": "function"
+            },
+            {
+                "name": "normalizeCapabilityTier",
+                "type": "function"
+            }
+        ],
+        "keySymbols": [
+            {
+                "name": "assertCapabilityAllowed",
+                "type": "function",
+                "exported": true
+            },
+            {
+                "name": "buildMcpCapabilityPolicy",
+                "type": "function",
+                "exported": true
+            },
+            {
+                "name": "normalizeCapabilityTier",
+                "type": "function",
+                "exported": true
+            }
+        ],
+        "imports": [],
+        "calls": [],
+        "risks": [],
+        "updatedAt": "2026-06-06T09:00:14.907Z"
+    },
+    {
         "path": "src/mcp/errors.js",
         "roleSummary": "Source module used by project scanning.",
         "exports": [
@@ -1617,20 +1656,11 @@
         "roleSummary": "Source module used by project scanning.",
         "exports": [
             {
-                "name": "buildMcpCapabilityPolicy",
-                "type": "function"
-            },
-            {
                 "name": "buildMcpTools",
                 "type": "function"
             }
         ],
         "keySymbols": [
-            {
-                "name": "buildMcpCapabilityPolicy",
-                "type": "function",
-                "exported": true
-            },
             {
                 "name": "buildMcpTools",
                 "type": "function",
@@ -1638,11 +1668,6 @@
             },
             {
                 "name": "asJsonResult",
-                "type": "function",
-                "exported": false
-            },
-            {
-                "name": "assertCapabilityAllowed",
                 "type": "function",
                 "exported": false
             },
@@ -1703,11 +1728,6 @@
             },
             {
                 "name": "normalizeArgs",
-                "type": "function",
-                "exported": false
-            },
-            {
-                "name": "normalizeCapabilityTier",
                 "type": "function",
                 "exported": false
             },
@@ -1777,11 +1797,12 @@
             "../runtime/context-budget.js",
             "../runtime/serialize.js",
             "../runtime/context-observability.js",
-            "../scan/index.js"
+            "../scan/index.js",
+            "./capabilities.js"
         ],
         "calls": [],
         "risks": [],
-        "updatedAt": "2026-05-23T18:36:29.528Z"
+        "updatedAt": "2026-06-06T09:00:14.966Z"
     },
     {
         "path": "src/runtime/context-brief.js",
@@ -3124,6 +3145,113 @@
         "updatedAt": "2026-05-11T10:58:01.980Z"
     },
     {
+        "path": "src/scan/freshness.js",
+        "roleSummary": "Source module used by project scanning.",
+        "exports": [
+            {
+                "name": "computeContextFreshness",
+                "type": "function"
+            },
+            {
+                "name": "detectFileListDiff",
+                "type": "function"
+            },
+            {
+                "name": "getLatestProjectMtimeMs",
+                "type": "function"
+            },
+            {
+                "name": "hasTaskMetadataNewerThan",
+                "type": "function"
+            }
+        ],
+        "keySymbols": [
+            {
+                "name": "computeContextFreshness",
+                "type": "function",
+                "exported": true
+            },
+            {
+                "name": "detectFileListDiff",
+                "type": "function",
+                "exported": true
+            },
+            {
+                "name": "getLatestProjectMtimeMs",
+                "type": "function",
+                "exported": true
+            },
+            {
+                "name": "hasTaskMetadataNewerThan",
+                "type": "function",
+                "exported": true
+            },
+            {
+                "name": "computeEntrypointDrift",
+                "type": "function",
+                "exported": false
+            },
+            {
+                "name": "computeFileGroupsDrift",
+                "type": "function",
+                "exported": false
+            },
+            {
+                "name": "computeLockfileChanged",
+                "type": "function",
+                "exported": false
+            },
+            {
+                "name": "computeSymbolsDrift",
+                "type": "function",
+                "exported": false
+            },
+            {
+                "name": "computeWorksetMissingFiles",
+                "type": "function",
+                "exported": false
+            },
+            {
+                "name": "fingerprintKeyForBaseline",
+                "type": "function",
+                "exported": false
+            },
+            {
+                "name": "isPlainObject",
+                "type": "function",
+                "exported": false
+            },
+            {
+                "name": "listProjectFiles",
+                "type": "function",
+                "exported": false
+            },
+            {
+                "name": "normalizeRelPath",
+                "type": "function",
+                "exported": false
+            },
+            {
+                "name": "pickActiveLockfileFingerprint",
+                "type": "function",
+                "exported": false
+            }
+        ],
+        "imports": [
+            "node:fs",
+            "node:path",
+            "./constants.js",
+            "./fs-utils.js",
+            "../runtime/root-context.js",
+            "../runtime/stable-sort.js",
+            "./package-utils.js",
+            "./task-files.js"
+        ],
+        "calls": [],
+        "risks": [],
+        "updatedAt": "2026-06-06T09:01:42.446Z"
+    },
+    {
         "path": "src/scan/fs-utils.js",
         "roleSummary": "Source module used by project scanning.",
         "exports": [
@@ -3247,10 +3375,6 @@
         "roleSummary": "Source module used by project scanning.",
         "exports": [
             {
-                "name": "computeContextFreshness",
-                "type": "function"
-            },
-            {
                 "name": "computeScanCheckState",
                 "type": "function"
             },
@@ -3265,11 +3389,6 @@
         ],
         "keySymbols": [
             {
-                "name": "computeContextFreshness",
-                "type": "function",
-                "exported": true
-            },
-            {
                 "name": "computeScanCheckState",
                 "type": "function",
                 "exported": true
@@ -3285,37 +3404,7 @@
                 "exported": true
             },
             {
-                "name": "buildProjectScanData",
-                "type": "function",
-                "exported": false
-            },
-            {
                 "name": "combineCheckUpdates",
-                "type": "function",
-                "exported": false
-            },
-            {
-                "name": "computeEntrypointDrift",
-                "type": "function",
-                "exported": false
-            },
-            {
-                "name": "computeFileGroupsDrift",
-                "type": "function",
-                "exported": false
-            },
-            {
-                "name": "computeLockfileChanged",
-                "type": "function",
-                "exported": false
-            },
-            {
-                "name": "computeSymbolsDrift",
-                "type": "function",
-                "exported": false
-            },
-            {
-                "name": "computeWorksetMissingFiles",
                 "type": "function",
                 "exported": false
             },
@@ -3325,27 +3414,7 @@
                 "exported": false
             },
             {
-                "name": "detectFileListDiff",
-                "type": "function",
-                "exported": false
-            },
-            {
-                "name": "extractReferencedDirectories",
-                "type": "function",
-                "exported": false
-            },
-            {
-                "name": "fingerprintKeyForBaseline",
-                "type": "function",
-                "exported": false
-            },
-            {
                 "name": "formatDescriptiveList",
-                "type": "function",
-                "exported": false
-            },
-            {
-                "name": "getLatestProjectMtimeMs",
                 "type": "function",
                 "exported": false
             },
@@ -3355,47 +3424,7 @@
                 "exported": false
             },
             {
-                "name": "hasTaskMetadataNewerThan",
-                "type": "function",
-                "exported": false
-            },
-            {
-                "name": "isPlainObject",
-                "type": "function",
-                "exported": false
-            },
-            {
-                "name": "listProjectFiles",
-                "type": "function",
-                "exported": false
-            },
-            {
                 "name": "maybeAppendLearnableScanEvent",
-                "type": "function",
-                "exported": false
-            },
-            {
-                "name": "mergeStructureWithReferences",
-                "type": "function",
-                "exported": false
-            },
-            {
-                "name": "normalizeRelPath",
-                "type": "function",
-                "exported": false
-            },
-            {
-                "name": "pickActiveLockfileFingerprint",
-                "type": "function",
-                "exported": false
-            },
-            {
-                "name": "printAutoScanResult",
-                "type": "function",
-                "exported": false
-            },
-            {
-                "name": "printChanges",
                 "type": "function",
                 "exported": false
             },
@@ -3410,38 +3439,36 @@
                 "exported": false
             },
             {
-                "name": "printDefaultScanResult",
+                "name": "printSkippedUpdateResult",
+                "type": "function",
+                "exported": false
+            },
+            {
+                "name": "updateProjectIndexSafe",
                 "type": "function",
                 "exported": false
             }
         ],
         "imports": [
-            "node:fs",
-            "node:path",
-            "./detectors/entry-points.js",
-            "./detectors/overview.js",
-            "./detectors/project-type.js",
-            "./detectors/reusable-system.js",
-            "./detectors/risk-areas.js",
-            "./detectors/ui-system.js",
             "./constants.js",
             "./context.js",
-            "./detectors/structure.js",
             "./fs-utils.js",
             "../loop/store.js",
             "../runtime/root-context.js",
-            "../runtime/stable-sort.js",
             "../runtime/rdl/pdgl.js",
             "./package-utils.js",
             "./indexers/project-index.js",
             "./system-overview.js",
             "./task-files.js",
             "./writers/project-md.js",
-            "../runtime/json-core.js"
+            "../runtime/json-core.js",
+            "./scan-data.js",
+            "./freshness.js",
+            "./scan-output.js"
         ],
         "calls": [],
         "risks": [],
-        "updatedAt": "2026-05-23T18:32:09.425Z"
+        "updatedAt": "2026-06-06T09:02:32.886Z"
     },
     {
         "path": "src/scan/indexers/project-index.js",
@@ -3540,6 +3567,21 @@
             },
             {
                 "name": "existingFiles",
+                "type": "function",
+                "exported": false
+            },
+            {
+                "name": "extractImports",
+                "type": "function",
+                "exported": false
+            },
+            {
+                "name": "extractSymbolsFromFile",
+                "type": "function",
+                "exported": false
+            },
+            {
+                "name": "fileConfidence",
                 "type": "function",
                 "exported": false
             }
@@ -3697,6 +3739,85 @@
         "calls": [],
         "risks": [],
         "updatedAt": "2026-05-10T09:10:43.223Z"
+    },
+    {
+        "path": "src/scan/scan-data.js",
+        "roleSummary": "Source module used by project scanning.",
+        "exports": [
+            {
+                "name": "buildProjectScanData",
+                "type": "function"
+            }
+        ],
+        "keySymbols": [
+            {
+                "name": "buildProjectScanData",
+                "type": "function",
+                "exported": true
+            }
+        ],
+        "imports": [
+            "./detectors/entry-points.js",
+            "./detectors/overview.js",
+            "./detectors/project-type.js",
+            "./detectors/reusable-system.js",
+            "./detectors/risk-areas.js",
+            "./detectors/ui-system.js",
+            "./detectors/structure.js",
+            "./fs-utils.js",
+            "./package-utils.js"
+        ],
+        "calls": [],
+        "risks": [],
+        "updatedAt": "2026-06-06T08:58:03.894Z"
+    },
+    {
+        "path": "src/scan/scan-output.js",
+        "roleSummary": "Source module used by project scanning.",
+        "exports": [
+            {
+                "name": "printAutoScanResult",
+                "type": "function"
+            },
+            {
+                "name": "printDefaultScanResult",
+                "type": "function"
+            },
+            {
+                "name": "printScanPlan",
+                "type": "function"
+            },
+            {
+                "name": "printWarnings",
+                "type": "function"
+            }
+        ],
+        "keySymbols": [
+            {
+                "name": "printAutoScanResult",
+                "type": "function",
+                "exported": true
+            },
+            {
+                "name": "printDefaultScanResult",
+                "type": "function",
+                "exported": true
+            },
+            {
+                "name": "printScanPlan",
+                "type": "function",
+                "exported": true
+            },
+            {
+                "name": "printWarnings",
+                "type": "function",
+                "exported": true
+            }
+        ],
+        "imports": [],
+        "calls": [],
+        "risks": [],
+        "updatedAt": "2026-06-06T08:58:03.952Z"
     },
     {
         "path": "src/scan/system-overview.js",
@@ -3964,6 +4085,16 @@
         "updatedAt": "2026-05-11T10:29:33.447Z"
     },
     {
+        "path": "test/cli-surface.test.js",
+        "roleSummary": "Automated test coverage for CLI behavior.",
+        "exports": [],
+        "keySymbols": [],
+        "imports": [],
+        "calls": [],
+        "risks": [],
+        "updatedAt": "2026-06-06T09:05:03.025Z"
+    },
+    {
         "path": "test/cli.test.js",
         "roleSummary": "Automated test coverage for CLI behavior.",
         "exports": [],
@@ -3971,7 +4102,17 @@
         "imports": [],
         "calls": [],
         "risks": [],
-        "updatedAt": "2026-06-06T08:50:52.235Z"
+        "updatedAt": "2026-06-06T09:00:45.454Z"
+    },
+    {
+        "path": "test/docs.test.js",
+        "roleSummary": "Automated test coverage for CLI behavior.",
+        "exports": [],
+        "keySymbols": [],
+        "imports": [],
+        "calls": [],
+        "risks": [],
+        "updatedAt": "2026-06-06T09:05:03.026Z"
     },
     {
         "path": "test/helpers.js",
@@ -3982,6 +4123,46 @@
         "calls": [],
         "risks": [],
         "updatedAt": "2026-05-10T08:56:42.390Z"
+    },
+    {
+        "path": "test/mcp.test.js",
+        "roleSummary": "Automated test coverage for CLI behavior.",
+        "exports": [],
+        "keySymbols": [],
+        "imports": [],
+        "calls": [],
+        "risks": [],
+        "updatedAt": "2026-06-06T09:05:03.026Z"
+    },
+    {
+        "path": "test/runtime.test.js",
+        "roleSummary": "Automated test coverage for CLI behavior.",
+        "exports": [],
+        "keySymbols": [],
+        "imports": [],
+        "calls": [],
+        "risks": [],
+        "updatedAt": "2026-06-06T09:05:03.026Z"
+    },
+    {
+        "path": "test/scan.test.js",
+        "roleSummary": "Automated test coverage for CLI behavior.",
+        "exports": [],
+        "keySymbols": [],
+        "imports": [],
+        "calls": [],
+        "risks": [],
+        "updatedAt": "2026-06-06T09:05:03.026Z"
+    },
+    {
+        "path": "test/test-utils.js",
+        "roleSummary": "Automated test coverage for CLI behavior.",
+        "exports": [],
+        "keySymbols": [],
+        "imports": [],
+        "calls": [],
+        "risks": [],
+        "updatedAt": "2026-06-06T09:03:54.320Z"
     },
     {
         "path": "tools/vscode-confirmation-gate/extension.js",

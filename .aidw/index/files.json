@@ -107,7 +107,7 @@
         "path": "package.json",
         "type": "config",
         "description": "Package metadata, scripts, and CLI binary configuration.",
-        "updatedAt": "2026-06-06T08:51:00.656Z",
+        "updatedAt": "2026-06-06T08:54:38.427Z",
         "confidence": 0.85,
         "source": "heuristic"
     },
@@ -192,6 +192,14 @@
         "source": "heuristic"
     },
     {
+        "path": "src/mcp/capabilities.js",
+        "type": "source",
+        "description": "Source module used by project scanning.",
+        "updatedAt": "2026-06-06T09:00:14.907Z",
+        "confidence": 0.8,
+        "source": "heuristic"
+    },
+    {
         "path": "src/mcp/errors.js",
         "type": "source",
         "description": "Source module used by project scanning.",
@@ -227,7 +235,7 @@
         "path": "src/mcp/tools.js",
         "type": "source",
         "description": "Source module used by project scanning.",
-        "updatedAt": "2026-05-23T18:36:29.528Z",
+        "updatedAt": "2026-06-06T09:00:14.966Z",
         "confidence": 0.8,
         "source": "heuristic"
     },
@@ -416,6 +424,14 @@
         "source": "heuristic"
     },
     {
+        "path": "src/scan/freshness.js",
+        "type": "source",
+        "description": "Source module used by project scanning.",
+        "updatedAt": "2026-06-06T09:01:42.446Z",
+        "confidence": 0.8,
+        "source": "heuristic"
+    },
+    {
         "path": "src/scan/fs-utils.js",
         "type": "source",
         "description": "Source module used by project scanning.",
@@ -427,7 +443,7 @@
         "path": "src/scan/index.js",
         "type": "source",
         "description": "Source module used by project scanning.",
-        "updatedAt": "2026-05-23T18:32:09.425Z",
+        "updatedAt": "2026-06-06T09:02:32.886Z",
         "confidence": 0.8,
         "source": "heuristic"
     },
@@ -452,6 +468,22 @@
         "type": "source",
         "description": "Source module used by project scanning.",
         "updatedAt": "2026-05-10T09:10:43.223Z",
+        "confidence": 0.8,
+        "source": "heuristic"
+    },
+    {
+        "path": "src/scan/scan-data.js",
+        "type": "source",
+        "description": "Source module used by project scanning.",
+        "updatedAt": "2026-06-06T08:58:03.894Z",
+        "confidence": 0.8,
+        "source": "heuristic"
+    },
+    {
+        "path": "src/scan/scan-output.js",
+        "type": "source",
+        "description": "Source module used by project scanning.",
+        "updatedAt": "2026-06-06T08:58:03.952Z",
         "confidence": 0.8,
         "source": "heuristic"
     },
@@ -504,10 +536,26 @@
         "source": "heuristic"
     },
     {
+        "path": "test/cli-surface.test.js",
+        "type": "test",
+        "description": "Automated test coverage for CLI behavior.",
+        "updatedAt": "2026-06-06T09:05:03.025Z",
+        "confidence": 0.75,
+        "source": "heuristic"
+    },
+    {
         "path": "test/cli.test.js",
         "type": "test",
         "description": "Automated test coverage for CLI behavior.",
-        "updatedAt": "2026-06-06T08:50:52.235Z",
+        "updatedAt": "2026-06-06T09:00:45.454Z",
+        "confidence": 0.75,
+        "source": "heuristic"
+    },
+    {
+        "path": "test/docs.test.js",
+        "type": "test",
+        "description": "Automated test coverage for CLI behavior.",
+        "updatedAt": "2026-06-06T09:05:03.026Z",
         "confidence": 0.75,
         "source": "heuristic"
     },
@@ -516,6 +564,38 @@
         "type": "test",
         "description": "Automated test coverage for CLI behavior.",
         "updatedAt": "2026-05-10T08:56:42.390Z",
+        "confidence": 0.75,
+        "source": "heuristic"
+    },
+    {
+        "path": "test/mcp.test.js",
+        "type": "test",
+        "description": "Automated test coverage for CLI behavior.",
+        "updatedAt": "2026-06-06T09:05:03.026Z",
+        "confidence": 0.75,
+        "source": "heuristic"
+    },
+    {
+        "path": "test/runtime.test.js",
+        "type": "test",
+        "description": "Automated test coverage for CLI behavior.",
+        "updatedAt": "2026-06-06T09:05:03.026Z",
+        "confidence": 0.75,
+        "source": "heuristic"
+    },
+    {
+        "path": "test/scan.test.js",
+        "type": "test",
+        "description": "Automated test coverage for CLI behavior.",
+        "updatedAt": "2026-06-06T09:05:03.026Z",
+        "confidence": 0.75,
+        "source": "heuristic"
+    },
+    {
+        "path": "test/test-utils.js",
+        "type": "test",
+        "description": "Automated test coverage for CLI behavior.",
+        "updatedAt": "2026-06-06T09:03:54.320Z",
         "confidence": 0.75,
         "source": "heuristic"
     },

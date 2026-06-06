@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-06-06T08:51:00.717Z",
+    "generatedAt": "2026-06-06T09:05:03.026Z",
     "kind": "context",
     "payload": {
         "entrypoints": [
@@ -112,7 +112,7 @@
         ],
         "index": {
             "fileGroups": 14,
-            "indexedFiles": 67,
+            "indexedFiles": 77,
             "indexedSymbols": 500,
             "truncated": true
         },
@@ -249,6 +249,11 @@
             {
                 "description": "Source module used by project scanning.",
                 "path": "src/loop/store.js",
+                "type": "source"
+            },
+            {
+                "description": "Source module used by project scanning.",
+                "path": "src/mcp/capabilities.js",
                 "type": "source"
             },
             {
@@ -393,6 +398,11 @@
             },
             {
                 "description": "Source module used by project scanning.",
+                "path": "src/scan/freshness.js",
+                "type": "source"
+            },
+            {
+                "description": "Source module used by project scanning.",
                 "path": "src/scan/fs-utils.js",
                 "type": "source"
             },
@@ -414,6 +424,16 @@
             {
                 "description": "Source module used by project scanning.",
                 "path": "src/scan/python-utils.js",
+                "type": "source"
+            },
+            {
+                "description": "Source module used by project scanning.",
+                "path": "src/scan/scan-data.js",
+                "type": "source"
+            },
+            {
+                "description": "Source module used by project scanning.",
+                "path": "src/scan/scan-output.js",
                 "type": "source"
             },
             {
@@ -448,12 +468,42 @@
             },
             {
                 "description": "Automated test coverage for CLI behavior.",
+                "path": "test/cli-surface.test.js",
+                "type": "test"
+            },
+            {
+                "description": "Automated test coverage for CLI behavior.",
                 "path": "test/cli.test.js",
                 "type": "test"
             },
             {
                 "description": "Automated test coverage for CLI behavior.",
+                "path": "test/docs.test.js",
+                "type": "test"
+            },
+            {
+                "description": "Automated test coverage for CLI behavior.",
                 "path": "test/helpers.js",
+                "type": "test"
+            },
+            {
+                "description": "Automated test coverage for CLI behavior.",
+                "path": "test/mcp.test.js",
+                "type": "test"
+            },
+            {
+                "description": "Automated test coverage for CLI behavior.",
+                "path": "test/runtime.test.js",
+                "type": "test"
+            },
+            {
+                "description": "Automated test coverage for CLI behavior.",
+                "path": "test/scan.test.js",
+                "type": "test"
+            },
+            {
+                "description": "Automated test coverage for CLI behavior.",
+                "path": "test/test-utils.js",
                 "type": "test"
             },
             {
