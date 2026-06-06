@@ -1,5 +1,11 @@
 # repo-context-kit
 
+## 1.9.0
+
+### Minor Changes
+
+- 573e539: add 'doctor' command for setup diagnostics and version paths and Add comprehensive tests for runtime and scan functionalities
+
 ## 1.8.4
 
 ### Patch Changes
