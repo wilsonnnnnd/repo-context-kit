@@ -318,8 +318,10 @@ function printCheckResult(update) {
         console.log("Reason:");
         console.log(`* AUTO-GENERATED markers not found in ${CONTEXT_PROJECT_MD_PATH}`);
         console.log("");
-        console.log("Next:");
-        console.log("* Run 'rck scan' to regenerate.");
+        console.log("Fix:");
+        console.log("* Restore AUTO-GENERATED markers or regenerate the project context.");
+        console.log("* Run: rck scan");
+        console.log("* Run: rck doctor");
         return;
     }
 
@@ -351,8 +353,10 @@ function printCheckResult(update) {
         console.log("* task registry and task files are inconsistent");
     }
     console.log("");
-    console.log("Next:");
-    console.log("* Run 'rck scan' to update.");
+    console.log("Fix:");
+    console.log("* Run: rck scan");
+    console.log("* Run: rck scan --check");
+    console.log("* If this keeps failing, run: rck doctor");
 }
 
 function printSkippedUpdateResult() {
@@ -361,20 +365,33 @@ function printSkippedUpdateResult() {
     console.log("Reason:");
     console.log(`* AUTO-GENERATED markers not found in ${CONTEXT_PROJECT_MD_PATH}`);
     console.log("");
-    console.log("Next:");
+    console.log("Fix:");
     console.log(`* Add AUTO-GENERATED markers or regenerate ${CONTEXT_PROJECT_MD_PATH}.`);
+    console.log("* Run: rck doctor");
 }
 
 function printContextStatusError(status) {
     if (status.reason === "not-initialized") {
         console.log("ERROR Project not initialized");
-        console.log(`Missing: ${CONTEXT_DIR}/`);
-        console.log("Run: rck init");
+        console.log("");
+        console.log("Missing:");
+        console.log(`* ${CONTEXT_DIR}/`);
+        console.log("");
+        console.log("Fix:");
+        console.log("* Run: rck init");
+        console.log("* Fill PROJECT.md");
+        console.log("* Run: rck scan");
         return;
     }
 
     console.log("ERROR Project context is incomplete");
-    console.log("Run: rck scan --auto");
+    console.log("");
+    console.log("Missing:");
+    console.log(`* ${CONTEXT_PROJECT_MD_PATH} or runtime index files`);
+    console.log("");
+    console.log("Fix:");
+    console.log("* Run: rck doctor");
+    console.log("* Run: rck scan");
 }
 
 function updateProjectIndexSafe() {

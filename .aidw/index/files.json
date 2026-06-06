@@ -27,7 +27,7 @@
         "path": "bin/cli.js",
         "type": "entry",
         "description": "CLI entry point that parses commands and flags.",
-        "updatedAt": "2026-05-25T14:53:39.039Z",
+        "updatedAt": "2026-06-06T09:12:39.277Z",
         "confidence": 0.9,
         "source": "heuristic"
     },
@@ -36,6 +36,14 @@
         "type": "entry",
         "description": "Validates .aidw project context files.",
         "updatedAt": "2026-05-23T18:32:04.874Z",
+        "confidence": 0.9,
+        "source": "heuristic"
+    },
+    {
+        "path": "bin/doctor.js",
+        "type": "entry",
+        "description": "Project file relevant to repository structure.",
+        "updatedAt": "2026-06-06T09:13:38.759Z",
         "confidence": 0.9,
         "source": "heuristic"
     },
@@ -51,7 +59,7 @@
         "path": "bin/init.js",
         "type": "entry",
         "description": "Initializes the repo-context-kit project context.",
-        "updatedAt": "2026-05-23T18:40:13.308Z",
+        "updatedAt": "2026-06-06T09:12:39.367Z",
         "confidence": 0.9,
         "source": "heuristic"
     },
@@ -115,7 +123,7 @@
         "path": "README.md",
         "type": "other",
         "description": "Project file relevant to repository structure.",
-        "updatedAt": "2026-05-25T14:37:31.014Z",
+        "updatedAt": "2026-06-06T09:12:39.628Z",
         "confidence": 0.55,
         "source": "heuristic"
     },
@@ -443,7 +451,7 @@
         "path": "src/scan/index.js",
         "type": "source",
         "description": "Source module used by project scanning.",
-        "updatedAt": "2026-06-06T09:02:32.886Z",
+        "updatedAt": "2026-06-06T09:12:39.538Z",
         "confidence": 0.8,
         "source": "heuristic"
     },
@@ -483,7 +491,7 @@
         "path": "src/scan/scan-output.js",
         "type": "source",
         "description": "Source module used by project scanning.",
-        "updatedAt": "2026-06-06T08:58:03.952Z",
+        "updatedAt": "2026-06-06T09:12:39.451Z",
         "confidence": 0.8,
         "source": "heuristic"
     },
@@ -539,7 +547,7 @@
         "path": "test/cli-surface.test.js",
         "type": "test",
         "description": "Automated test coverage for CLI behavior.",
-        "updatedAt": "2026-06-06T09:05:03.025Z",
+        "updatedAt": "2026-06-06T09:13:12.216Z",
         "confidence": 0.75,
         "source": "heuristic"
     },
@@ -555,7 +563,7 @@
         "path": "test/docs.test.js",
         "type": "test",
         "description": "Automated test coverage for CLI behavior.",
-        "updatedAt": "2026-06-06T09:05:03.026Z",
+        "updatedAt": "2026-06-06T09:13:12.358Z",
         "confidence": 0.75,
         "source": "heuristic"
     },
@@ -587,7 +595,7 @@
         "path": "test/scan.test.js",
         "type": "test",
         "description": "Automated test coverage for CLI behavior.",
-        "updatedAt": "2026-06-06T09:05:03.026Z",
+        "updatedAt": "2026-06-06T09:13:12.292Z",
         "confidence": 0.75,
         "source": "heuristic"
     },

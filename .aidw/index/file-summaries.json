@@ -240,11 +240,12 @@
             "./scan.js",
             "./task.js",
             "./check.js",
-            "./metrics.js"
+            "./metrics.js",
+            "./doctor.js"
         ],
         "calls": [],
         "risks": [],
-        "updatedAt": "2026-05-25T14:53:39.039Z"
+        "updatedAt": "2026-06-06T09:12:39.277Z"
     },
     {
         "path": "bin/context.js",
@@ -437,6 +438,105 @@
         "updatedAt": "2026-05-23T18:32:04.874Z"
     },
     {
+        "path": "bin/doctor.js",
+        "roleSummary": "Project file relevant to repository structure.",
+        "exports": [
+            {
+                "name": "printVersionPaths",
+                "type": "function"
+            },
+            {
+                "name": "runDoctor",
+                "type": "function"
+            },
+            {
+                "name": "runInstallStatus",
+                "type": "function"
+            }
+        ],
+        "keySymbols": [
+            {
+                "name": "printVersionPaths",
+                "type": "function",
+                "exported": true
+            },
+            {
+                "name": "runDoctor",
+                "type": "function",
+                "exported": true
+            },
+            {
+                "name": "runInstallStatus",
+                "type": "function",
+                "exported": true
+            },
+            {
+                "name": "getCliPackage",
+                "type": "function",
+                "exported": false
+            },
+            {
+                "name": "getDeclaredVersion",
+                "type": "function",
+                "exported": false
+            },
+            {
+                "name": "getInstalledPackage",
+                "type": "function",
+                "exported": false
+            },
+            {
+                "name": "getInvokedPath",
+                "type": "function",
+                "exported": false
+            },
+            {
+                "name": "getMissingContextFiles",
+                "type": "function",
+                "exported": false
+            },
+            {
+                "name": "getPackagePath",
+                "type": "function",
+                "exported": false
+            },
+            {
+                "name": "getProjectPackage",
+                "type": "function",
+                "exported": false
+            },
+            {
+                "name": "printUsage",
+                "type": "function",
+                "exported": false
+            },
+            {
+                "name": "readPackageJson",
+                "type": "function",
+                "exported": false
+            },
+            {
+                "name": "resolveRealPath",
+                "type": "function",
+                "exported": false
+            }
+        ],
+        "imports": [
+            "fs",
+            "path",
+            "url",
+            "../src/scan/context.js",
+            "../src/scan/index.js",
+            "../src/scan/fs-utils.js",
+            "../src/scan/constants.js",
+            "../src/runtime/root-context.js",
+            "../src/runtime/rdl/pdgl.js"
+        ],
+        "calls": [],
+        "risks": [],
+        "updatedAt": "2026-06-06T09:13:38.759Z"
+    },
+    {
         "path": "bin/gate.js",
         "roleSummary": "Project file relevant to repository structure.",
         "exports": [
@@ -543,7 +643,7 @@
         ],
         "calls": [],
         "risks": [],
-        "updatedAt": "2026-05-23T18:40:13.308Z"
+        "updatedAt": "2026-06-06T09:12:39.367Z"
     },
     {
         "path": "bin/legacy-cli.js",
@@ -894,7 +994,7 @@
         "imports": [],
         "calls": [],
         "risks": [],
-        "updatedAt": "2026-05-25T14:37:31.014Z"
+        "updatedAt": "2026-06-06T09:12:39.628Z"
     },
     {
         "path": "src/budget/decision.js",
@@ -3437,16 +3537,6 @@
                 "name": "printContextStatusError",
                 "type": "function",
                 "exported": false
-            },
-            {
-                "name": "printSkippedUpdateResult",
-                "type": "function",
-                "exported": false
-            },
-            {
-                "name": "updateProjectIndexSafe",
-                "type": "function",
-                "exported": false
             }
         ],
         "imports": [
@@ -3468,7 +3558,7 @@
         ],
         "calls": [],
         "risks": [],
-        "updatedAt": "2026-06-06T09:02:32.886Z"
+        "updatedAt": "2026-06-06T09:12:39.538Z"
     },
     {
         "path": "src/scan/indexers/project-index.js",
@@ -3529,61 +3619,6 @@
                 "name": "updateProjectIndex",
                 "type": "function",
                 "exported": true
-            },
-            {
-                "name": "addSymbol",
-                "type": "function",
-                "exported": false
-            },
-            {
-                "name": "buildFileSummaries",
-                "type": "function",
-                "exported": false
-            },
-            {
-                "name": "classifyFile",
-                "type": "function",
-                "exported": false
-            },
-            {
-                "name": "deriveRisks",
-                "type": "function",
-                "exported": false
-            },
-            {
-                "name": "describeFile",
-                "type": "function",
-                "exported": false
-            },
-            {
-                "name": "describeSymbol",
-                "type": "function",
-                "exported": false
-            },
-            {
-                "name": "detectCalls",
-                "type": "function",
-                "exported": false
-            },
-            {
-                "name": "existingFiles",
-                "type": "function",
-                "exported": false
-            },
-            {
-                "name": "extractImports",
-                "type": "function",
-                "exported": false
-            },
-            {
-                "name": "extractSymbolsFromFile",
-                "type": "function",
-                "exported": false
-            },
-            {
-                "name": "fileConfidence",
-                "type": "function",
-                "exported": false
             }
         ],
         "imports": [
@@ -3817,7 +3852,7 @@
         "imports": [],
         "calls": [],
         "risks": [],
-        "updatedAt": "2026-06-06T08:58:03.952Z"
+        "updatedAt": "2026-06-06T09:12:39.451Z"
     },
     {
         "path": "src/scan/system-overview.js",
@@ -4092,7 +4127,7 @@
         "imports": [],
         "calls": [],
         "risks": [],
-        "updatedAt": "2026-06-06T09:05:03.025Z"
+        "updatedAt": "2026-06-06T09:13:12.216Z"
     },
     {
         "path": "test/cli.test.js",
@@ -4112,7 +4147,7 @@
         "imports": [],
         "calls": [],
         "risks": [],
-        "updatedAt": "2026-06-06T09:05:03.026Z"
+        "updatedAt": "2026-06-06T09:13:12.358Z"
     },
     {
         "path": "test/helpers.js",
@@ -4152,7 +4187,7 @@
         "imports": [],
         "calls": [],
         "risks": [],
-        "updatedAt": "2026-06-06T09:05:03.026Z"
+        "updatedAt": "2026-06-06T09:13:12.292Z"
     },
     {
         "path": "test/test-utils.js",

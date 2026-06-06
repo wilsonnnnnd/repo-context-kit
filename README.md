@@ -38,6 +38,7 @@ Default workflow:
 ```bash
 rck init
 rck scan
+rck doctor
 rck check
 rck task prompt <taskId>
 # human implementation
@@ -57,6 +58,7 @@ rck check --strict
 - `scan --check` verifies generated context and runtime JSON freshness.
 - `check --strict` evaluates governance signals without writing files.
 - `scan --auto` is a managed refresh mode for gated/MCP flows. It is not the default human workflow.
+- `doctor` explains setup, freshness, and PDGL readiness when something feels off.
 
 Command reference:
 
@@ -67,6 +69,9 @@ rck init --force
 rck init --force --update-agent-files
 rck scan [--check]
 rck scan --auto
+rck doctor
+rck install-status
+rck version --paths
 rck context brief
 rck context next-task
 rck context workset <taskId>

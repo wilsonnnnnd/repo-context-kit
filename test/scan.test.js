@@ -58,6 +58,36 @@ test("scan help uses help routing without running scan", async () => {
     process.exitCode = 0;
 });
 
+test("scan on uninitialized project gives action-first fix steps", async () => {
+    await withTempProject(async () => {
+        process.exitCode = 0;
+        const { output } = await withCapturedConsole(() => runCliMain(["scan"]));
+        const text = output.join("\n");
+
+        assert.equal(process.exitCode, 1);
+        assert.match(text, /ERROR Project not initialized/);
+        assert.match(text, /Missing:/);
+        assert.match(text, /Fix:/);
+        assert.match(text, /Run: rck init/);
+        process.exitCode = 0;
+    });
+});
+
+test("scan default result points users to verification and doctor", async () => {
+    await withTempProject(async () => {
+        await withMutedConsole(() => runInit());
+        writeFile("package.json", JSON.stringify({ name: "scan-next", version: "0.0.0", type: "module" }, null, 4) + "\n");
+        writeFile("src/main.js", "export function main() { return 1; }\n");
+
+        const { output } = await withCapturedConsole(() => runScan());
+        const text = output.join("\n");
+        assert.match(text, /Next:/);
+        assert.match(text, /Run: rck scan --check/);
+        assert.match(text, /Prepare AI context: rck context next-task/);
+        assert.match(text, /Diagnose setup: rck doctor/);
+    });
+});
+
 test("scan writes runtime/v1 JSON and core context/task commands remain usable", async () => {
     await withTempProject(async () => {
         await withMutedConsole(() => runInit());

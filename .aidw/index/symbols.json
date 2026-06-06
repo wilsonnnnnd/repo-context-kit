@@ -85,7 +85,7 @@
         "file": "bin/cli.js",
         "description": "Provides project scanning behavior.",
         "exported": true,
-        "updatedAt": "2026-05-25T14:53:39.039Z",
+        "updatedAt": "2026-06-06T09:12:39.277Z",
         "confidence": 0.8,
         "source": "regex"
     },
@@ -110,6 +110,36 @@
         "source": "regex"
     },
     {
+        "name": "printVersionPaths",
+        "type": "function",
+        "file": "bin/doctor.js",
+        "description": "Provides project scanning behavior.",
+        "exported": true,
+        "updatedAt": "2026-06-06T09:13:38.759Z",
+        "confidence": 0.8,
+        "source": "regex"
+    },
+    {
+        "name": "runDoctor",
+        "type": "function",
+        "file": "bin/doctor.js",
+        "description": "Runs a CLI command workflow.",
+        "exported": true,
+        "updatedAt": "2026-06-06T09:13:38.759Z",
+        "confidence": 0.8,
+        "source": "regex"
+    },
+    {
+        "name": "runInstallStatus",
+        "type": "function",
+        "file": "bin/doctor.js",
+        "description": "Runs a CLI command workflow.",
+        "exported": true,
+        "updatedAt": "2026-06-06T09:13:38.759Z",
+        "confidence": 0.8,
+        "source": "regex"
+    },
+    {
         "name": "runGate",
         "type": "function",
         "file": "bin/gate.js",
@@ -125,7 +155,7 @@
         "file": "bin/init.js",
         "description": "Runs a CLI command workflow.",
         "exported": true,
-        "updatedAt": "2026-05-23T18:40:13.308Z",
+        "updatedAt": "2026-06-06T09:12:39.367Z",
         "confidence": 0.8,
         "source": "regex"
     },
@@ -1345,7 +1375,7 @@
         "file": "src/scan/index.js",
         "description": "Provides project scanning behavior.",
         "exported": true,
-        "updatedAt": "2026-06-06T09:02:32.886Z",
+        "updatedAt": "2026-06-06T09:12:39.538Z",
         "confidence": 0.8,
         "source": "regex"
     },
@@ -1355,7 +1385,7 @@
         "file": "src/scan/index.js",
         "description": "Provides project scanning behavior.",
         "exported": true,
-        "updatedAt": "2026-06-06T09:02:32.886Z",
+        "updatedAt": "2026-06-06T09:12:39.538Z",
         "confidence": 0.8,
         "source": "regex"
     },
@@ -1365,7 +1395,7 @@
         "file": "src/scan/index.js",
         "description": "Runs a CLI command workflow.",
         "exported": true,
-        "updatedAt": "2026-06-06T09:02:32.886Z",
+        "updatedAt": "2026-06-06T09:12:39.538Z",
         "confidence": 0.8,
         "source": "regex"
     },
@@ -1555,7 +1585,7 @@
         "file": "src/scan/scan-output.js",
         "description": "Provides project scanning behavior.",
         "exported": true,
-        "updatedAt": "2026-06-06T08:58:03.952Z",
+        "updatedAt": "2026-06-06T09:12:39.451Z",
         "confidence": 0.8,
         "source": "regex"
     },
@@ -1565,7 +1595,7 @@
         "file": "src/scan/scan-output.js",
         "description": "Provides project scanning behavior.",
         "exported": true,
-        "updatedAt": "2026-06-06T08:58:03.952Z",
+        "updatedAt": "2026-06-06T09:12:39.451Z",
         "confidence": 0.8,
         "source": "regex"
     },
@@ -1575,7 +1605,7 @@
         "file": "src/scan/scan-output.js",
         "description": "Provides project scanning behavior.",
         "exported": true,
-        "updatedAt": "2026-06-06T08:58:03.952Z",
+        "updatedAt": "2026-06-06T09:12:39.451Z",
         "confidence": 0.8,
         "source": "regex"
     },
@@ -1585,7 +1615,7 @@
         "file": "src/scan/scan-output.js",
         "description": "Provides project scanning behavior.",
         "exported": true,
-        "updatedAt": "2026-06-06T08:58:03.952Z",
+        "updatedAt": "2026-06-06T09:12:39.451Z",
         "confidence": 0.8,
         "source": "regex"
     },
@@ -1885,7 +1915,7 @@
         "file": "bin/cli.js",
         "description": "Provides project scanning behavior.",
         "exported": false,
-        "updatedAt": "2026-05-25T14:53:39.039Z",
+        "updatedAt": "2026-06-06T09:12:39.277Z",
         "confidence": 0.65,
         "source": "regex"
     },
@@ -1895,7 +1925,7 @@
         "file": "bin/cli.js",
         "description": "Provides project scanning behavior.",
         "exported": false,
-        "updatedAt": "2026-05-25T14:53:39.039Z",
+        "updatedAt": "2026-06-06T09:12:39.277Z",
         "confidence": 0.65,
         "source": "regex"
     },
@@ -1905,7 +1935,7 @@
         "file": "bin/cli.js",
         "description": "Provides project scanning behavior.",
         "exported": false,
-        "updatedAt": "2026-05-25T14:53:39.039Z",
+        "updatedAt": "2026-06-06T09:12:39.277Z",
         "confidence": 0.65,
         "source": "regex"
     },
@@ -1915,7 +1945,7 @@
         "file": "bin/cli.js",
         "description": "Provides project scanning behavior.",
         "exported": false,
-        "updatedAt": "2026-05-25T14:53:39.039Z",
+        "updatedAt": "2026-06-06T09:12:39.277Z",
         "confidence": 0.65,
         "source": "regex"
     },
@@ -1925,7 +1955,7 @@
         "file": "bin/cli.js",
         "description": "Provides project scanning behavior.",
         "exported": false,
-        "updatedAt": "2026-05-25T14:53:39.039Z",
+        "updatedAt": "2026-06-06T09:12:39.277Z",
         "confidence": 0.65,
         "source": "regex"
     },
@@ -1935,7 +1965,7 @@
         "file": "bin/cli.js",
         "description": "Provides project scanning behavior.",
         "exported": false,
-        "updatedAt": "2026-05-25T14:53:39.039Z",
+        "updatedAt": "2026-06-06T09:12:39.277Z",
         "confidence": 0.65,
         "source": "regex"
     },
@@ -1945,7 +1975,7 @@
         "file": "bin/cli.js",
         "description": "Provides project scanning behavior.",
         "exported": false,
-        "updatedAt": "2026-05-25T14:53:39.039Z",
+        "updatedAt": "2026-06-06T09:12:39.277Z",
         "confidence": 0.65,
         "source": "regex"
     },
@@ -1955,7 +1985,7 @@
         "file": "bin/cli.js",
         "description": "Provides project scanning behavior.",
         "exported": false,
-        "updatedAt": "2026-05-25T14:53:39.039Z",
+        "updatedAt": "2026-06-06T09:12:39.277Z",
         "confidence": 0.65,
         "source": "regex"
     },
@@ -1965,7 +1995,7 @@
         "file": "bin/cli.js",
         "description": "Provides project scanning behavior.",
         "exported": false,
-        "updatedAt": "2026-05-25T14:53:39.039Z",
+        "updatedAt": "2026-06-06T09:12:39.277Z",
         "confidence": 0.65,
         "source": "regex"
     },
@@ -2400,6 +2430,106 @@
         "source": "regex"
     },
     {
+        "name": "getCliPackage",
+        "type": "function",
+        "file": "bin/doctor.js",
+        "description": "Provides project scanning behavior.",
+        "exported": false,
+        "updatedAt": "2026-06-06T09:13:38.759Z",
+        "confidence": 0.65,
+        "source": "regex"
+    },
+    {
+        "name": "getDeclaredVersion",
+        "type": "function",
+        "file": "bin/doctor.js",
+        "description": "Provides project scanning behavior.",
+        "exported": false,
+        "updatedAt": "2026-06-06T09:13:38.759Z",
+        "confidence": 0.65,
+        "source": "regex"
+    },
+    {
+        "name": "getInstalledPackage",
+        "type": "function",
+        "file": "bin/doctor.js",
+        "description": "Provides project scanning behavior.",
+        "exported": false,
+        "updatedAt": "2026-06-06T09:13:38.759Z",
+        "confidence": 0.65,
+        "source": "regex"
+    },
+    {
+        "name": "getInvokedPath",
+        "type": "function",
+        "file": "bin/doctor.js",
+        "description": "Provides project scanning behavior.",
+        "exported": false,
+        "updatedAt": "2026-06-06T09:13:38.759Z",
+        "confidence": 0.65,
+        "source": "regex"
+    },
+    {
+        "name": "getMissingContextFiles",
+        "type": "function",
+        "file": "bin/doctor.js",
+        "description": "Provides project scanning behavior.",
+        "exported": false,
+        "updatedAt": "2026-06-06T09:13:38.759Z",
+        "confidence": 0.65,
+        "source": "regex"
+    },
+    {
+        "name": "getPackagePath",
+        "type": "function",
+        "file": "bin/doctor.js",
+        "description": "Provides project scanning behavior.",
+        "exported": false,
+        "updatedAt": "2026-06-06T09:13:38.759Z",
+        "confidence": 0.65,
+        "source": "regex"
+    },
+    {
+        "name": "getProjectPackage",
+        "type": "function",
+        "file": "bin/doctor.js",
+        "description": "Provides project scanning behavior.",
+        "exported": false,
+        "updatedAt": "2026-06-06T09:13:38.759Z",
+        "confidence": 0.65,
+        "source": "regex"
+    },
+    {
+        "name": "printUsage",
+        "type": "function",
+        "file": "bin/doctor.js",
+        "description": "Provides project scanning behavior.",
+        "exported": false,
+        "updatedAt": "2026-06-06T09:13:38.759Z",
+        "confidence": 0.65,
+        "source": "regex"
+    },
+    {
+        "name": "readPackageJson",
+        "type": "function",
+        "file": "bin/doctor.js",
+        "description": "Provides project scanning behavior.",
+        "exported": false,
+        "updatedAt": "2026-06-06T09:13:38.759Z",
+        "confidence": 0.65,
+        "source": "regex"
+    },
+    {
+        "name": "resolveRealPath",
+        "type": "function",
+        "file": "bin/doctor.js",
+        "description": "Provides project scanning behavior.",
+        "exported": false,
+        "updatedAt": "2026-06-06T09:13:38.759Z",
+        "confidence": 0.65,
+        "source": "regex"
+    },
+    {
         "name": "printGateStatus",
         "type": "function",
         "file": "bin/gate.js",
@@ -2425,7 +2555,7 @@
         "file": "bin/init.js",
         "description": "Provides project scanning behavior.",
         "exported": false,
-        "updatedAt": "2026-05-23T18:40:13.308Z",
+        "updatedAt": "2026-06-06T09:12:39.367Z",
         "confidence": 0.65,
         "source": "regex"
     },
@@ -2435,7 +2565,7 @@
         "file": "bin/init.js",
         "description": "Provides project scanning behavior.",
         "exported": false,
-        "updatedAt": "2026-05-23T18:40:13.308Z",
+        "updatedAt": "2026-06-06T09:12:39.367Z",
         "confidence": 0.65,
         "source": "regex"
     },
@@ -2445,7 +2575,7 @@
         "file": "bin/init.js",
         "description": "Provides project scanning behavior.",
         "exported": false,
-        "updatedAt": "2026-05-23T18:40:13.308Z",
+        "updatedAt": "2026-06-06T09:12:39.367Z",
         "confidence": 0.65,
         "source": "regex"
     },
@@ -2455,7 +2585,7 @@
         "file": "bin/init.js",
         "description": "Provides project scanning behavior.",
         "exported": false,
-        "updatedAt": "2026-05-23T18:40:13.308Z",
+        "updatedAt": "2026-06-06T09:12:39.367Z",
         "confidence": 0.65,
         "source": "regex"
     },
@@ -2465,7 +2595,7 @@
         "file": "bin/init.js",
         "description": "Provides project scanning behavior.",
         "exported": false,
-        "updatedAt": "2026-05-23T18:40:13.308Z",
+        "updatedAt": "2026-06-06T09:12:39.367Z",
         "confidence": 0.65,
         "source": "regex"
     },
@@ -2475,7 +2605,7 @@
         "file": "bin/init.js",
         "description": "Provides project scanning behavior.",
         "exported": false,
-        "updatedAt": "2026-05-23T18:40:13.308Z",
+        "updatedAt": "2026-06-06T09:12:39.367Z",
         "confidence": 0.65,
         "source": "regex"
     },
@@ -2485,7 +2615,7 @@
         "file": "bin/init.js",
         "description": "Provides project scanning behavior.",
         "exported": false,
-        "updatedAt": "2026-05-23T18:40:13.308Z",
+        "updatedAt": "2026-06-06T09:12:39.367Z",
         "confidence": 0.65,
         "source": "regex"
     },
@@ -2495,7 +2625,7 @@
         "file": "bin/init.js",
         "description": "Provides project scanning behavior.",
         "exported": false,
-        "updatedAt": "2026-05-23T18:40:13.308Z",
+        "updatedAt": "2026-06-06T09:12:39.367Z",
         "confidence": 0.65,
         "source": "regex"
     },
@@ -2505,7 +2635,7 @@
         "file": "bin/init.js",
         "description": "Provides project scanning behavior.",
         "exported": false,
-        "updatedAt": "2026-05-23T18:40:13.308Z",
+        "updatedAt": "2026-06-06T09:12:39.367Z",
         "confidence": 0.65,
         "source": "regex"
     },
@@ -4805,7 +4935,7 @@
         "file": "src/scan/index.js",
         "description": "Provides project scanning behavior.",
         "exported": false,
-        "updatedAt": "2026-06-06T09:02:32.886Z",
+        "updatedAt": "2026-06-06T09:12:39.538Z",
         "confidence": 0.65,
         "source": "regex"
     },
@@ -4815,7 +4945,7 @@
         "file": "src/scan/index.js",
         "description": "Provides project scanning behavior.",
         "exported": false,
-        "updatedAt": "2026-06-06T09:02:32.886Z",
+        "updatedAt": "2026-06-06T09:12:39.538Z",
         "confidence": 0.65,
         "source": "regex"
     },
@@ -4825,7 +4955,7 @@
         "file": "src/scan/index.js",
         "description": "Provides project scanning behavior.",
         "exported": false,
-        "updatedAt": "2026-06-06T09:02:32.886Z",
+        "updatedAt": "2026-06-06T09:12:39.538Z",
         "confidence": 0.65,
         "source": "regex"
     },
@@ -4835,7 +4965,7 @@
         "file": "src/scan/index.js",
         "description": "Provides project scanning behavior.",
         "exported": false,
-        "updatedAt": "2026-06-06T09:02:32.886Z",
+        "updatedAt": "2026-06-06T09:12:39.538Z",
         "confidence": 0.65,
         "source": "regex"
     },
@@ -4845,7 +4975,7 @@
         "file": "src/scan/index.js",
         "description": "Provides project scanning behavior.",
         "exported": false,
-        "updatedAt": "2026-06-06T09:02:32.886Z",
+        "updatedAt": "2026-06-06T09:12:39.538Z",
         "confidence": 0.65,
         "source": "regex"
     },
@@ -4855,7 +4985,7 @@
         "file": "src/scan/index.js",
         "description": "Provides project scanning behavior.",
         "exported": false,
-        "updatedAt": "2026-06-06T09:02:32.886Z",
+        "updatedAt": "2026-06-06T09:12:39.538Z",
         "confidence": 0.65,
         "source": "regex"
     },
@@ -4865,137 +4995,7 @@
         "file": "src/scan/index.js",
         "description": "Provides project scanning behavior.",
         "exported": false,
-        "updatedAt": "2026-06-06T09:02:32.886Z",
-        "confidence": 0.65,
-        "source": "regex"
-    },
-    {
-        "name": "printSkippedUpdateResult",
-        "type": "function",
-        "file": "src/scan/index.js",
-        "description": "Provides project scanning behavior.",
-        "exported": false,
-        "updatedAt": "2026-06-06T09:02:32.886Z",
-        "confidence": 0.65,
-        "source": "regex"
-    },
-    {
-        "name": "updateProjectIndexSafe",
-        "type": "function",
-        "file": "src/scan/index.js",
-        "description": "Updates generated project context files.",
-        "exported": false,
-        "updatedAt": "2026-06-06T09:02:32.886Z",
-        "confidence": 0.65,
-        "source": "regex"
-    },
-    {
-        "name": "addSymbol",
-        "type": "function",
-        "file": "src/scan/indexers/project-index.js",
-        "description": "Provides project scanning behavior.",
-        "exported": false,
-        "updatedAt": "2026-05-11T10:26:21.756Z",
-        "confidence": 0.65,
-        "source": "regex"
-    },
-    {
-        "name": "buildFileSummaries",
-        "type": "function",
-        "file": "src/scan/indexers/project-index.js",
-        "description": "Builds structured scan data.",
-        "exported": false,
-        "updatedAt": "2026-05-11T10:26:21.756Z",
-        "confidence": 0.65,
-        "source": "regex"
-    },
-    {
-        "name": "classifyFile",
-        "type": "function",
-        "file": "src/scan/indexers/project-index.js",
-        "description": "Provides project scanning behavior.",
-        "exported": false,
-        "updatedAt": "2026-05-11T10:26:21.756Z",
-        "confidence": 0.65,
-        "source": "regex"
-    },
-    {
-        "name": "deriveRisks",
-        "type": "function",
-        "file": "src/scan/indexers/project-index.js",
-        "description": "Provides project scanning behavior.",
-        "exported": false,
-        "updatedAt": "2026-05-11T10:26:21.756Z",
-        "confidence": 0.65,
-        "source": "regex"
-    },
-    {
-        "name": "describeFile",
-        "type": "function",
-        "file": "src/scan/indexers/project-index.js",
-        "description": "Provides project scanning behavior.",
-        "exported": false,
-        "updatedAt": "2026-05-11T10:26:21.756Z",
-        "confidence": 0.65,
-        "source": "regex"
-    },
-    {
-        "name": "describeSymbol",
-        "type": "function",
-        "file": "src/scan/indexers/project-index.js",
-        "description": "Provides project scanning behavior.",
-        "exported": false,
-        "updatedAt": "2026-05-11T10:26:21.756Z",
-        "confidence": 0.65,
-        "source": "regex"
-    },
-    {
-        "name": "detectCalls",
-        "type": "function",
-        "file": "src/scan/indexers/project-index.js",
-        "description": "Detects project structure or package signals.",
-        "exported": false,
-        "updatedAt": "2026-05-11T10:26:21.756Z",
-        "confidence": 0.65,
-        "source": "regex"
-    },
-    {
-        "name": "existingFiles",
-        "type": "function",
-        "file": "src/scan/indexers/project-index.js",
-        "description": "Provides project scanning behavior.",
-        "exported": false,
-        "updatedAt": "2026-05-11T10:26:21.756Z",
-        "confidence": 0.65,
-        "source": "regex"
-    },
-    {
-        "name": "extractImports",
-        "type": "function",
-        "file": "src/scan/indexers/project-index.js",
-        "description": "Provides project scanning behavior.",
-        "exported": false,
-        "updatedAt": "2026-05-11T10:26:21.756Z",
-        "confidence": 0.65,
-        "source": "regex"
-    },
-    {
-        "name": "extractSymbolsFromFile",
-        "type": "function",
-        "file": "src/scan/indexers/project-index.js",
-        "description": "Provides project scanning behavior.",
-        "exported": false,
-        "updatedAt": "2026-05-11T10:26:21.756Z",
-        "confidence": 0.65,
-        "source": "regex"
-    },
-    {
-        "name": "fileConfidence",
-        "type": "function",
-        "file": "src/scan/indexers/project-index.js",
-        "description": "Provides project scanning behavior.",
-        "exported": false,
-        "updatedAt": "2026-05-11T10:26:21.756Z",
+        "updatedAt": "2026-06-06T09:12:39.538Z",
         "confidence": 0.65,
         "source": "regex"
     }

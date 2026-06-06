@@ -111,13 +111,19 @@ function printList(title, items, options = {}) {
     }
 }
 
-function printNext(options = {}) {
+function printNext(results, options = {}) {
     if (options.leadingBlank !== false) {
         console.log("");
     }
 
     console.log("Next:");
-    console.log("* Run rck scan");
+    if (results.created.includes(HUMAN_PROJECT_BRIEF_PATH)) {
+        console.log("* Fill PROJECT.md");
+    } else {
+        console.log("* Review PROJECT.md");
+    }
+    console.log("* Run: rck scan");
+    console.log("* Run: rck doctor");
 }
 
 function getDisplayCreatedItems(results) {
@@ -154,7 +160,7 @@ function printInitResult(results) {
         printList(title, items, { prioritizeAgentFiles: title === "Updated" });
     });
 
-    printNext();
+    printNext(results);
 }
 
 export async function runInit(options = {}) {
@@ -191,7 +197,7 @@ export async function runInit(options = {}) {
         printList("Would update", results.updated, { prioritizeAgentFiles: true });
         console.log("");
         printList("Would skip", results.skipped);
-        printNext();
+        printNext(results);
         return results;
     }
 

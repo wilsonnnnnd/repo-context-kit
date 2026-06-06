@@ -52,6 +52,8 @@ test("default help exposes only the slim agent runtime surface", async () => {
     assert.match(text, /\binit\b/);
     assert.match(text, /scan \[--check\]/);
     assert.match(text, /check \[--strict\]/);
+    assert.match(text, /\bdoctor\b/);
+    assert.match(text, /install-status/);
     assert.match(text, /context next-task/);
     assert.match(text, /task prompt <taskId>/);
     assert.match(text, /Default workflow:/);
@@ -62,6 +64,7 @@ test("default help exposes only the slim agent runtime surface", async () => {
     assert.match(text, /Local\/CI: rck scan --check && rck check --strict/);
     assert.match(text, /scan --check verifies generated context freshness/);
     assert.match(text, /check --strict evaluates governance signals without writing files/);
+    assert.match(text, /version --paths/);
     assert.match(text, /gate status\|confirm\|run-test/);
     assert.match(text, /rck <command>/);
     assert.match(text, /rck-mcp/);
@@ -77,6 +80,8 @@ test("subcommand help is delegated consistently", async () => {
         { args: ["task", "--help"], match: /rck task prompt <taskId>/ },
         { args: ["gate", "--help"], match: /rck gate reset[\s\S]*rck gate run-test <taskId> --token <token>/ },
         { args: ["check", "--help"], match: /rck check \[--explain\] \[--strict \| --warn-only\]/ },
+        { args: ["doctor", "--help"], match: /rck doctor[\s\S]*rck install-status[\s\S]*rck version --paths/ },
+        { args: ["install-status", "--help"], match: /rck doctor[\s\S]*rck install-status[\s\S]*rck version --paths/ },
         { args: ["metrics", "--help"], match: /rck metrics/ },
     ];
 
@@ -101,6 +106,56 @@ test("init help uses help routing without running init", async () => {
         assert.equal(fs.existsSync(path.resolve(".aidw")), false);
     });
     process.exitCode = 0;
+});
+
+test("init output gives action-first onboarding steps", async () => {
+    await withTempProject(async () => {
+        const { output } = await withCapturedConsole(() => runInit());
+        const text = output.join("\n");
+
+        assert.match(text, /Next:/);
+        assert.match(text, /Fill PROJECT\.md/);
+        assert.match(text, /Run: rck scan/);
+        assert.match(text, /Run: rck doctor/);
+    });
+});
+
+test("doctor explains setup state and version paths", async () => {
+    await withTempProject(async () => {
+        process.exitCode = 0;
+        const notInitialized = await withCapturedConsole(() => runCliMain(["doctor"]));
+        assert.match(notInitialized.output.join("\n"), /Doctor/);
+        assert.match(notInitialized.output.join("\n"), /State: Needs attention/);
+        assert.match(notInitialized.output.join("\n"), /Run: rck init/);
+
+        await withMutedConsole(() => runInit());
+        const initialized = await withCapturedConsole(() => runCliMain(["doctor"]));
+        const initializedText = initialized.output.join("\n");
+        assert.match(initializedText, /Initialized: yes/);
+        assert.match(initializedText, /PDGL:v1:/);
+
+        const paths = await withCapturedConsole(() => runCliMain(["version", "--paths"]));
+        const pathsText = paths.output.join("\n");
+        assert.match(pathsText, /Version: \d+\.\d+\.\d+/);
+        assert.match(pathsText, /Paths:/);
+        assert.match(pathsText, /Package:/);
+    });
+});
+
+test("install-status reports dependency and resolved package paths", async () => {
+    await withTempProject(async () => {
+        writeFile(
+            "package.json",
+            JSON.stringify({ devDependencies: { "repo-context-kit": "1.8.5" } }, null, 4) + "\n",
+        );
+
+        const { output } = await withCapturedConsole(() => runCliMain(["install-status"]));
+        const text = output.join("\n");
+        assert.match(text, /Install Status/);
+        assert.match(text, /Project dependency: 1\.8\.5/);
+        assert.match(text, /Installed package: not installed/);
+        assert.match(text, /Local install:/);
+    });
 });
 
 test("unknown command falls back to canonical help", async () => {

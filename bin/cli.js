@@ -9,6 +9,7 @@ import { runScan } from "./scan.js";
 import { runTask } from "./task.js";
 import { runCheck } from "./check.js";
 import { runMetrics } from "./metrics.js";
+import { printVersionPaths, runDoctor, runInstallStatus } from "./doctor.js";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -17,6 +18,8 @@ const DEFAULT_COMMAND_SURFACE = [
     { command: "init", description: "Initialize repository runtime files" },
     { command: "scan [--check]", description: "Write or check runtime/v1 JSON and bounded indexes" },
     { command: "check [--strict]", description: "Evaluate deterministic governance/preflight signals" },
+    { command: "doctor", description: "Explain setup, freshness, and PDGL readiness" },
+    { command: "install-status", description: "Show installed/dependency version paths" },
     { command: "context brief", description: "Read compact bounded context" },
     { command: "context next-task", description: "Select next runtime task" },
     { command: "context workset <taskId>", description: "Read bounded task workset" },
@@ -68,6 +71,7 @@ Runtime JSON: .aidw/runtime/*.json
 Global options:
   --help                    Show this help message
   --version                 Show package version
+  version --paths           Show package version with resolved CLI paths
 
 MCP:
   rck-mcp [--root <path>] [--enable-write] [--enable-tests] [--enable-external-side-effects]
@@ -139,6 +143,17 @@ export async function main(args = process.argv.slice(2)) {
         return;
     }
 
+    if (command === "version") {
+        const commandIndex = args.indexOf(command);
+        const versionArgs = args.slice(commandIndex + 1);
+        if (versionArgs.includes("--paths")) {
+            printVersionPaths();
+            return;
+        }
+        console.log(getVersion());
+        return;
+    }
+
     if (command === "init") {
         const commandIndex = args.indexOf(command);
         const initArgs = args.slice(commandIndex + 1);
@@ -197,6 +212,18 @@ export async function main(args = process.argv.slice(2)) {
     if (command === "check") {
         const commandIndex = args.indexOf(command);
         await runCheck(args.slice(commandIndex + 1));
+        return;
+    }
+
+    if (command === "doctor") {
+        const commandIndex = args.indexOf(command);
+        await runDoctor(args.slice(commandIndex + 1));
+        return;
+    }
+
+    if (command === "install-status") {
+        const commandIndex = args.indexOf(command);
+        await runInstallStatus(args.slice(commandIndex + 1));
         return;
     }
 

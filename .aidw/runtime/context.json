@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-06-06T09:05:03.026Z",
+    "generatedAt": "2026-06-06T09:13:38.759Z",
     "kind": "context",
     "payload": {
         "entrypoints": [
@@ -22,6 +22,10 @@
             {
                 "name": "CLI entry",
                 "path": "bin/context.js"
+            },
+            {
+                "name": "CLI entry",
+                "path": "bin/doctor.js"
             },
             {
                 "name": "CLI entry",
@@ -112,7 +116,7 @@
         ],
         "index": {
             "fileGroups": 14,
-            "indexedFiles": 77,
+            "indexedFiles": 78,
             "indexedSymbols": 500,
             "truncated": true
         },
@@ -154,6 +158,11 @@
             {
                 "description": "Validates .aidw project context files.",
                 "path": "bin/context.js",
+                "type": "entry"
+            },
+            {
+                "description": "Project file relevant to repository structure.",
+                "path": "bin/doctor.js",
                 "type": "entry"
             },
             {

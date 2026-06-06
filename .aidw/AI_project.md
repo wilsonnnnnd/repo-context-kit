@@ -53,6 +53,7 @@ The repository is packaged for npm distribution.
 - bin/check.js -> CLI command entry or command helper
 - bin/cli.js -> CLI command entry or command helper
 - bin/context.js -> CLI command entry or command helper
+- bin/doctor.js -> CLI command entry or command helper
 - bin/gate.js -> CLI command entry or command helper
 - bin/init.js -> CLI command entry or command helper
 - bin/legacy-cli.js -> CLI command entry or command helper

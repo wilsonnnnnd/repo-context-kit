@@ -42,8 +42,20 @@ export function printDefaultScanResult(result) {
     );
     console.log("");
     console.log("Next:");
-    console.log("* Provide task/task.md and task/T-*.md files");
-    console.log("* Or prepare AI context: rck context next-task");
+    if (result.updatedFiles.length > 0) {
+        console.log("* Run: rck scan --check");
+    } else {
+        console.log("* Context is already fresh");
+    }
+    if (result.project.entryPoints.length === 0) {
+        console.log("* Add an entry point or package.json so scan can map the project more precisely");
+    }
+    if (result.warnings.length > 0) {
+        console.log("* Fix task registry warnings, then run: rck scan");
+    } else {
+        console.log("* Prepare AI context: rck context next-task");
+    }
+    console.log("* Diagnose setup: rck doctor");
     printWarnings(result.warnings);
 }
 

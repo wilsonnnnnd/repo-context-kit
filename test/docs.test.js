@@ -53,6 +53,10 @@ test("README and package manifest reflect the hard slim surface", () => {
     assert.match(readme, /rck scan --check[\s\S]*rck check --strict/);
     assert.match(readme, /Preflight for local or CI usage:/);
     assert.match(readme, /`scan --auto` is a managed refresh mode for gated\/MCP flows/);
+    assert.match(readme, /`doctor` explains setup, freshness, and PDGL readiness/);
+    assert.match(readme, /rck doctor/);
+    assert.match(readme, /rck install-status/);
+    assert.match(readme, /rck version --paths/);
     assert.match(readme, /rck context brief/);
     assert.match(readme, /rck gate reset/);
     assert.match(readme, /rck gate run-test <taskId> --token <token> --json/);
