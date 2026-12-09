@@ -1,11 +1,18 @@
 import fs from "node:fs";
+import { createHash } from "node:crypto";
+import { getRepoRoot } from "../runtime/root-context.js";
 import path from "node:path";
 
 const CACHE_DIR = ".aidw";
 const CACHE_FILE = "context-cache.md";
-const CACHE_PROTOCOL = "context-cache/v1";
+const CACHE_PROTOCOL = "context-cache/v2";
 
 const INPUT_FILES = [
+    "package.json",
+    ".aidw/rules-canonical.md",
+    ".aidw/runtime/context.json",
+    ".aidw/runtime/task.json",
+    ".aidw/runtime/verification.json",
     "AGENTS.md",
     "PROJECT.md",
     ".aidw/AI_project.md",
@@ -19,19 +26,18 @@ const INPUT_FILES = [
     ".aidw/context-loop.jsonl",
 ];
 
-function getCachePath(cwd = process.cwd()) {
+function getCachePath(cwd = getRepoRoot()) {
     return path.resolve(cwd, CACHE_DIR, CACHE_FILE);
 }
 
-function getInputSnapshot(cwd = process.cwd()) {
+function getInputSnapshot(cwd = getRepoRoot()) {
     const snapshot = {};
     for (const rel of INPUT_FILES) {
         const full = path.resolve(cwd, rel);
         try {
-            const stat = fs.statSync(full);
-            snapshot[rel] = stat.mtimeMs;
+            snapshot[rel] = createHash("sha256").update(fs.readFileSync(full)).digest("hex");
         } catch {
-            snapshot[rel] = 0;
+            snapshot[rel] = null;
         }
     }
     return snapshot;
@@ -55,14 +61,14 @@ function isSnapshotFresh(saved, current) {
         return false;
     }
     for (const rel of INPUT_FILES) {
-        if (Number(saved[rel] ?? 0) !== Number(current[rel] ?? 0)) {
+        if (saved[rel] !== current[rel]) {
             return false;
         }
     }
     return true;
 }
 
-export function getCachedBriefDigest(cwd = process.cwd()) {
+export function getCachedBriefDigest(cwd = getRepoRoot()) {
     const cachePath = getCachePath(cwd);
     if (!fs.existsSync(cachePath)) {
         return null;
@@ -84,7 +90,7 @@ export function getCachedBriefDigest(cwd = process.cwd()) {
     return raw.trimEnd() + "\n";
 }
 
-export function writeBriefDigestCache(content, cwd = process.cwd()) {
+export function writeBriefDigestCache(content, cwd = getRepoRoot()) {
     const dir = path.resolve(cwd, CACHE_DIR);
     fs.mkdirSync(dir, { recursive: true });
     const cachePath = getCachePath(cwd);

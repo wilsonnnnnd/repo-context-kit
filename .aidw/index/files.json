@@ -3,7 +3,7 @@
         "path": "AGENTS.md",
         "type": "other",
         "description": "Project file relevant to repository structure.",
-        "updatedAt": "2026-12-09T13:02:00.374Z",
+        "updatedAt": "2026-12-09T13:08:19.699Z",
         "confidence": 0.55,
         "source": "heuristic"
     },
@@ -35,7 +35,7 @@
         "path": "bin/context.js",
         "type": "entry",
         "description": "Validates .aidw project context files.",
-        "updatedAt": "2026-05-23T18:32:04.874Z",
+        "updatedAt": "2026-12-09T13:09:21.277Z",
         "confidence": 0.9,
         "source": "heuristic"
     },
@@ -115,7 +115,7 @@
         "path": "package.json",
         "type": "config",
         "description": "Package metadata, scripts, and CLI binary configuration.",
-        "updatedAt": "2026-12-09T13:03:27.700Z",
+        "updatedAt": "2026-12-09T13:12:35.523Z",
         "confidence": 0.85,
         "source": "heuristic"
     },
@@ -123,7 +123,7 @@
         "path": "README.md",
         "type": "other",
         "description": "Project file relevant to repository structure.",
-        "updatedAt": "2026-12-09T13:02:00.376Z",
+        "updatedAt": "2026-12-09T13:09:21.278Z",
         "confidence": 0.55,
         "source": "heuristic"
     },
@@ -187,7 +187,7 @@
         "path": "src/loop/context-cache.js",
         "type": "source",
         "description": "Source module used by project scanning.",
-        "updatedAt": "2026-05-11T09:58:08.331Z",
+        "updatedAt": "2026-12-09T13:08:19.696Z",
         "confidence": 0.8,
         "source": "heuristic"
     },
@@ -243,7 +243,7 @@
         "path": "src/mcp/tools.js",
         "type": "source",
         "description": "Source module used by project scanning.",
-        "updatedAt": "2026-06-06T09:00:14.966Z",
+        "updatedAt": "2026-12-09T13:08:19.698Z",
         "confidence": 0.8,
         "source": "heuristic"
     },
@@ -267,7 +267,7 @@
         "path": "src/runtime/context-compression.js",
         "type": "source",
         "description": "Source module used by project scanning.",
-        "updatedAt": "2026-05-16T14:10:02.246Z",
+        "updatedAt": "2026-12-09T13:08:19.695Z",
         "confidence": 0.8,
         "source": "heuristic"
     },
@@ -356,6 +356,14 @@
         "type": "source",
         "description": "Source module used by project scanning.",
         "updatedAt": "2026-05-23T18:32:09.386Z",
+        "confidence": 0.8,
+        "source": "heuristic"
+    },
+    {
+        "path": "src/runtime/task-workset.js",
+        "type": "source",
+        "description": "Source module used by project scanning.",
+        "updatedAt": "2026-12-09T13:08:19.697Z",
         "confidence": 0.8,
         "source": "heuristic"
     },
@@ -555,7 +563,15 @@
         "path": "test/cli.test.js",
         "type": "test",
         "description": "Automated test coverage for CLI behavior.",
-        "updatedAt": "2026-12-09T13:02:00.377Z",
+        "updatedAt": "2026-12-09T13:08:48.848Z",
+        "confidence": 0.75,
+        "source": "heuristic"
+    },
+    {
+        "path": "test/context-quality.test.js",
+        "type": "test",
+        "description": "Automated test coverage for CLI behavior.",
+        "updatedAt": "2026-12-09T13:10:01.907Z",
         "confidence": 0.75,
         "source": "heuristic"
     },

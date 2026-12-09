@@ -5,3 +5,4 @@ import "./runtime.test.js";
 import "./docs.test.js";
 
 import "./freshness-noise.test.js";
+import "./context-quality.test.js";

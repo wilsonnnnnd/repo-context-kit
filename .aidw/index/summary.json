@@ -1,15 +1,15 @@
 {
-    "generatedAt": "2026-12-09T13:04:18.629Z",
-    "totalFilesScanned": 109,
-    "indexedFiles": 79,
+    "generatedAt": "2026-12-09T13:12:36.118Z",
+    "totalFilesScanned": 111,
+    "indexedFiles": 81,
     "indexedSymbols": 500,
     "fileGroups": 14,
-    "packageJsonDigest": "63acd75df27fc38faea4f4e2d4442b6ad81602f83371c7ae208edc7fb83f3922",
+    "packageJsonDigest": "fef79d189322aa6c8a8e172942e4dd94b63086c9aae313686acb632c30586c16",
     "lockfileFingerprints": {
         "packageLock": {
             "path": "package-lock.json",
-            "sha256": "3204b0bdcb03e28c7ddce081bc8846a2e9c897ed41c0504ba3ce81f25f0e31eb",
-            "bytes": 52903,
+            "sha256": "f80defbfef753c079a908b88580e79cd572db5d1d2488128bbaa88d562a336d5",
+            "bytes": 52905,
             "truncated": false,
             "maxBytes": null
         },

@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-12-09T13:04:18.629Z",
+    "generatedAt": "2026-12-09T13:12:36.118Z",
     "kind": "context",
     "payload": {
         "entrypoints": [
@@ -116,7 +116,7 @@
         ],
         "index": {
             "fileGroups": 14,
-            "indexedFiles": 79,
+            "indexedFiles": 81,
             "indexedSymbols": 500,
             "truncated": true
         },
@@ -362,6 +362,11 @@
             },
             {
                 "description": "Source module used by project scanning.",
+                "path": "src/runtime/task-workset.js",
+                "type": "source"
+            },
+            {
+                "description": "Source module used by project scanning.",
                 "path": "src/scan/constants.js",
                 "type": "source"
             },
@@ -487,6 +492,11 @@
             },
             {
                 "description": "Automated test coverage for CLI behavior.",
+                "path": "test/context-quality.test.js",
+                "type": "test"
+            },
+            {
+                "description": "Automated test coverage for CLI behavior.",
                 "path": "test/docs.test.js",
                 "type": "test"
             },
@@ -524,11 +534,6 @@
                 "description": "Project file relevant to repository structure.",
                 "path": "tools/vscode-confirmation-gate/extension.js",
                 "type": "other"
-            },
-            {
-                "description": "Project configuration file.",
-                "path": "tools/vscode-confirmation-gate/package.json",
-                "type": "config"
             }
         ]
     },

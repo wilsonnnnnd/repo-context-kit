@@ -1,5 +1,11 @@
 # repo-context-kit
 
+## 1.10.0
+
+### Minor Changes
+
+- Rank MCP and JSON worksets by task relevance, hash nested context correctly, validate brief cache inputs by content and repo root, and simplify agent reading entrypoints.
+
 ## 1.9.1
 
 ### Patch Changes

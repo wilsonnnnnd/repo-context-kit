@@ -102,3 +102,9 @@ Start with `rck context brief`, inspect the relevant task/workset, and expand on
 The repository index and freshness walk exclude `.local`, `playwright-report` and `test-results` directories, alongside existing build/dependency exclusions. This prevents private task runtime files and browser reports from inflating context or invalidating scans. It does not delete those files or implement a general secrets filter.
 
 After upgrading, run `rck scan` to refresh generated context, then `rck scan --check` and `rck check --strict`. Existing agent files are not silently overwritten; review template changes before explicitly using `rck init --force --update-agent-files`.
+
+## Task context quality
+
+`rck context workset <taskId>` and `rck.context.workset` rank the indexed files using the task title and facts, with explicit file paths preferred. They return bounded candidates, not a guarantee of complete dependency coverage; no task match returns an empty file list. CLI task worksets include the saved task facts so resuming agents can inspect the goal and acceptance criteria. Required checks describe what to run, not evidence that tests passed.
+
+Context hashes include nested values and preserve array order. The internal brief-cache helper uses content fingerprints (including package metadata, canonical rules and runtime state), scopes paths to the selected repository, and invalidates older cache headers. This does not automatically refresh generated scan artifacts: run `rck scan --check` and explicitly refresh stale context.

@@ -7,7 +7,7 @@
         "imports": [],
         "calls": [],
         "risks": [],
-        "updatedAt": "2026-12-09T13:02:00.374Z"
+        "updatedAt": "2026-12-09T13:08:19.699Z"
     },
     {
         "path": "bin/_cli-utils.js",
@@ -414,6 +414,7 @@
         ],
         "imports": [
             "node:fs",
+            "../src/runtime/task-workset.js",
             "path",
             "../src/runtime/stable-sort.js",
             "../src/docs/doc-extractor.js",
@@ -435,7 +436,7 @@
         ],
         "calls": [],
         "risks": [],
-        "updatedAt": "2026-05-23T18:32:04.874Z"
+        "updatedAt": "2026-12-09T13:09:21.277Z"
     },
     {
         "path": "bin/doctor.js",
@@ -984,7 +985,7 @@
         "imports": [],
         "calls": [],
         "risks": [],
-        "updatedAt": "2026-12-09T13:03:27.700Z"
+        "updatedAt": "2026-12-09T13:12:35.523Z"
     },
     {
         "path": "README.md",
@@ -994,7 +995,7 @@
         "imports": [],
         "calls": [],
         "risks": [],
-        "updatedAt": "2026-12-09T13:02:00.376Z"
+        "updatedAt": "2026-12-09T13:09:21.278Z"
     },
     {
         "path": "src/budget/decision.js",
@@ -1523,6 +1524,8 @@
         ],
         "imports": [
             "node:fs",
+            "node:crypto",
+            "../runtime/root-context.js",
             "node:path"
         ],
         "calls": [
@@ -1531,7 +1534,7 @@
         "risks": [
             "fs-write"
         ],
-        "updatedAt": "2026-05-11T09:58:08.331Z"
+        "updatedAt": "2026-12-09T13:08:19.696Z"
     },
     {
         "path": "src/loop/store.js",
@@ -1888,6 +1891,7 @@
             }
         ],
         "imports": [
+            "../runtime/task-workset.js",
             "node:fs",
             "node:path",
             "./spawn-cli.js",
@@ -1902,7 +1906,7 @@
         ],
         "calls": [],
         "risks": [],
-        "updatedAt": "2026-06-06T09:00:14.966Z"
+        "updatedAt": "2026-12-09T13:08:19.698Z"
     },
     {
         "path": "src/runtime/context-brief.js",
@@ -2138,7 +2142,7 @@
         ],
         "calls": [],
         "risks": [],
-        "updatedAt": "2026-05-16T14:10:02.246Z"
+        "updatedAt": "2026-12-09T13:08:19.695Z"
     },
     {
         "path": "src/runtime/context-observability.js",
@@ -2905,6 +2909,29 @@
         "updatedAt": "2026-05-23T18:32:09.386Z"
     },
     {
+        "path": "src/runtime/task-workset.js",
+        "roleSummary": "Source module used by project scanning.",
+        "exports": [
+            {
+                "name": "selectTaskWorkset",
+                "type": "function"
+            }
+        ],
+        "keySymbols": [
+            {
+                "name": "selectTaskWorkset",
+                "type": "function",
+                "exported": true
+            }
+        ],
+        "imports": [
+            "./stable-sort.js"
+        ],
+        "calls": [],
+        "risks": [],
+        "updatedAt": "2026-12-09T13:08:19.697Z"
+    },
+    {
         "path": "src/scan/constants.js",
         "roleSummary": "Source module used by project scanning.",
         "exports": [],
@@ -3532,11 +3559,6 @@
                 "name": "printCheckResult",
                 "type": "function",
                 "exported": false
-            },
-            {
-                "name": "printContextStatusError",
-                "type": "function",
-                "exported": false
             }
         ],
         "imports": [
@@ -4137,7 +4159,17 @@
         "imports": [],
         "calls": [],
         "risks": [],
-        "updatedAt": "2026-12-09T13:02:00.377Z"
+        "updatedAt": "2026-12-09T13:08:48.848Z"
+    },
+    {
+        "path": "test/context-quality.test.js",
+        "roleSummary": "Automated test coverage for CLI behavior.",
+        "exports": [],
+        "keySymbols": [],
+        "imports": [],
+        "calls": [],
+        "risks": [],
+        "updatedAt": "2026-12-09T13:10:01.907Z"
     },
     {
         "path": "test/docs.test.js",

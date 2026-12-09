@@ -4,20 +4,9 @@ Single workflow entry point for AI coding tools in this repository.
 
 ## Required Reading
 
-Primary sources:
-- `PROJECT.md` — Human-owned project context
-- `.aidw/AI_project.md` — Generated AI context (from scan)
+Start with `PROJECT.md`, `rck context brief`, and the current task/workset when present. Read `.aidw/rules-canonical.md` for applicable engineering constraints. Reuse unchanged context during the same task.
 
-Governance:
-- `.aidw/rules-canonical.md` — All rules and execution discipline (canonical source)
-- `.aidw/workflow.md` — AI-assisted development workflow
-- `.aidw/confirmation-protocol.md` — Click-to-confirm execution protocol
-- `.aidw/safety.md` — Protected areas and change safety rules
-- `.aidw/system-overview.md` — Available context sources
-- `.aidw/task-entry.md` — Task request template
-
-Current task:
-- `task/T-*.md` file when one exists (for UI context on frontend tasks: see `## UI Design Context` in `.aidw/AI_project.md`)
+Expand `.aidw/AI_project.md` or `.aidw/system-overview.md` only when locating code or resolving missing/stale context. Read `.aidw/safety.md` and `.aidw/confirmation-protocol.md` when execution or protected areas are involved. `.aidw/task-entry.md` is a task template, not mandatory reading for every request.
 
 ## Workflow Role
 
@@ -28,7 +17,7 @@ Classify requests into:
 
 ## Execution Model
 
-1. Understand project: read PROJECT.md + .aidw/AI_project.md
+1. Understand project: read PROJECT.md and the compact context; expand only when needed
 2. Read `.aidw/rules-canonical.md` for all rules (single source of truth)
 3. For frontend tasks: read UI Design Context
 4. Draft task (Goal, Background, Scope, Requirements, Acceptance Criteria, Test Command, DoD)

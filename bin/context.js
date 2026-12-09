@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 import fs from "node:fs";
+import { selectTaskWorkset } from "../src/runtime/task-workset.js";
 import path from "path";
 import { stablePathCompare } from "../src/runtime/stable-sort.js";
 import { extractMarkdownListItems } from "../src/docs/doc-extractor.js";
@@ -721,12 +722,13 @@ function toWorksetJson(taskId, options = {}) {
                   owner: clampString(selectedTask.owner, 80),
                   dependencies: capList(selectedTask.dependencies, 16, (item) => clampString(item, 32)),
                   file: selectedTask.file || null,
+                  facts: selectedTask.facts || {},
               }
             : null,
         workset: {
             detail,
             deep,
-            files: capList(runtime.context?.payload?.topFiles, fileLimit, (file) => ({
+            files: capList(selectTaskWorkset(selectedTask, readJson(CONTEXT_INDEX_FILES_PATH) ?? runtime.context?.payload?.topFiles, fileLimit), fileLimit, (file) => ({
                 path: clampString(file?.path, 240),
                 type: clampString(file?.type, 80),
                 description: clampString(file?.description, 180),

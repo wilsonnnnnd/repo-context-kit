@@ -16,7 +16,12 @@ export function computeContextHash(context) {
     
     const normalized = typeof context === "string" 
         ? context 
-        : JSON.stringify(context, Object.keys(context).sort());
+        : JSON.stringify(context, (_key, value) => {
+            if (value && typeof value === "object" && !Array.isArray(value)) {
+                return Object.fromEntries(Object.keys(value).sort().map(key => [key, value[key]]));
+            }
+            return value;
+        });
     
     return createHash("sha256").update(normalized).digest("hex").slice(0, 16);
 }

@@ -1,3 +1,4 @@
+import { selectTaskWorkset } from "../runtime/task-workset.js";
 import fs from "node:fs";
 import path from "node:path";
 import { spawnCli, isValidToken } from "./spawn-cli.js";
@@ -380,7 +381,7 @@ export function buildMcpTools({ rootDir, enableWrite, enableTests, enableExterna
                 }
                 const baseLimit = detail === "full" ? 20 : detail === "compact" ? 10 : 6;
                 const fileLimit = deep ? Math.min(baseLimit + 8, 28) : baseLimit;
-                const files = limitArray(runtime.context?.payload?.topFiles, fileLimit).map((file) => ({
+                const files = selectTaskWorkset(task, loadJsonIndex(rootDir, ".aidw/index/files.json", runtime.context?.payload?.topFiles ?? []), fileLimit).map((file) => ({
                     path: file?.path ?? null,
                     type: file?.type ?? null,
                     description: file?.description ?? null,
