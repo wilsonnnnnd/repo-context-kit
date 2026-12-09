@@ -2,6 +2,8 @@
 
 Compact deterministic repository runtime for AI coding agents.
 
+[npm package](https://www.npmjs.com/package/repo-context-kit) · [GitHub](https://github.com/wilsonnnnnd/repo-context-kit)
+
 repo-context-kit is MCP-native first: MCP transport + runtime/v1 JSON state + minimal CLI fallback.
 
 Primary interfaces:
@@ -11,6 +13,21 @@ Primary interfaces:
 3. minimal CLI (`rck`)
 
 It provides bounded repository context, runtime task state, verification framing, and confirmation-gated execution for AI coding agents.
+
+## Install
+
+Requires Node.js 18 or later. Install in your project to keep the tool version reproducible:
+
+```bash
+npm install --save-dev repo-context-kit
+npx rck init
+npx rck scan
+npx rck context brief
+```
+
+Run local CLI commands through `npx rck`. For a global installation, use `npm install --global repo-context-kit`; the examples below use the directly available `rck` and `rck-mcp` commands.
+
+Package versions and installation details: [repo-context-kit on npm](https://www.npmjs.com/package/repo-context-kit).
 
 ## MCP
 
