@@ -32,7 +32,7 @@ Classify requests into:
 2. Read `.aidw/rules-canonical.md` for all rules (single source of truth)
 3. For frontend tasks: read UI Design Context
 4. Draft task (Goal, Background, Scope, Requirements, Acceptance Criteria, Test Command, DoD)
-5. Confirm before implementation
+5. Reuse explicit authorization for unchanged scope; ask only for missing authorization or changed scope. Tool gates and host approvals still apply.
 6. Verify against acceptance criteria after implementation
 
 **Reference:** `.aidw/rules-canonical.md` for AI behavior constraints, prioritization order, and discipline.

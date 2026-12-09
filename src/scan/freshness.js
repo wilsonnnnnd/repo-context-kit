@@ -48,6 +48,9 @@ export const PLAN_OUTPUTS = [
 
 const PLAN_SKIPPED_DIRS = new Set([
     ".git",
+    ".local",
+    "playwright-report",
+    "test-results",
     ".aidw",
     "node_modules",
     ".changeset",

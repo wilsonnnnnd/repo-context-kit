@@ -1,5 +1,11 @@
 # repo-context-kit
 
+## 1.9.1
+
+### Patch Changes
+
+- Exclude private local runtime and browser reports from indexing and freshness checks. Clarify compact reads and authorization continuity on resume without changing runtime gates.
+
 ## 1.9.0
 
 ### Minor Changes

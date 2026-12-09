@@ -22,7 +22,7 @@ Use `AGENTS.md` as the source of truth. See `.aidw/rules-canonical.md` for all r
   - REVIEW: user asks to review or provides an existing prompt/plan/task/implementation.
   - IMPLEMENT: otherwise.
 - If vague: ask only implementation-boundary questions, then stop.
-- If clear: draft a compact task summary (Goal, Scope, Checks/Requirements, Tests, Need), request confirmation, then implement and verify. Keep full Background/AC/DoD for audit mode or when needed.
+- If clear: draft a compact task summary (Goal, Scope, Checks/Requirements, Tests, Need), reuse existing explicit authorization or request missing confirmation, then implement and verify. Keep full Background/AC/DoD for audit mode or when needed.
 - Prefer running tests via `rck gate run-test <taskId>` when available.
 - For REVIEW without Task/AC: draft minimal Task/AC first, then review against it.
 

@@ -35,6 +35,9 @@ import { getLockfileFingerprints, getPackageJsonDigest } from "../package-utils.
 const SOURCE_EXTENSIONS = new Set([".js", ".jsx", ".mjs", ".cjs", ".ts", ".tsx", ".py"]);
 const SKIPPED_DIRS = new Set([
     ".git",
+    ".local",
+    "playwright-report",
+    "test-results",
     ".aidw",
     "node_modules",
     ".changeset",

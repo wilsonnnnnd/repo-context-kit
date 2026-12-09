@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-06-06T09:13:38.759Z",
+    "generatedAt": "2026-12-09T13:04:18.629Z",
     "kind": "context",
     "payload": {
         "entrypoints": [
@@ -116,7 +116,7 @@
         ],
         "index": {
             "fileGroups": 14,
-            "indexedFiles": 78,
+            "indexedFiles": 79,
             "indexedSymbols": 500,
             "truncated": true
         },
@@ -488,6 +488,11 @@
             {
                 "description": "Automated test coverage for CLI behavior.",
                 "path": "test/docs.test.js",
+                "type": "test"
+            },
+            {
+                "description": "Automated test coverage for CLI behavior.",
+                "path": "test/freshness-noise.test.js",
                 "type": "test"
             },
             {

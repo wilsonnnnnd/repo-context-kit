@@ -7,7 +7,7 @@
         "imports": [],
         "calls": [],
         "risks": [],
-        "updatedAt": "2026-05-23T13:07:14.626Z"
+        "updatedAt": "2026-12-09T13:02:00.374Z"
     },
     {
         "path": "bin/_cli-utils.js",
@@ -984,7 +984,7 @@
         "imports": [],
         "calls": [],
         "risks": [],
-        "updatedAt": "2026-06-06T08:54:38.427Z"
+        "updatedAt": "2026-12-09T13:03:27.700Z"
     },
     {
         "path": "README.md",
@@ -994,7 +994,7 @@
         "imports": [],
         "calls": [],
         "risks": [],
-        "updatedAt": "2026-06-06T09:12:39.628Z"
+        "updatedAt": "2026-12-09T13:02:00.376Z"
     },
     {
         "path": "src/budget/decision.js",
@@ -3349,7 +3349,7 @@
         ],
         "calls": [],
         "risks": [],
-        "updatedAt": "2026-06-06T09:01:42.446Z"
+        "updatedAt": "2026-12-09T13:02:00.373Z"
     },
     {
         "path": "src/scan/fs-utils.js",
@@ -3638,7 +3638,7 @@
         "risks": [
             "secrets-env"
         ],
-        "updatedAt": "2026-05-11T10:26:21.756Z"
+        "updatedAt": "2026-12-09T13:02:00.373Z"
     },
     {
         "path": "src/scan/package-utils.js",
@@ -4137,7 +4137,7 @@
         "imports": [],
         "calls": [],
         "risks": [],
-        "updatedAt": "2026-06-06T09:00:45.454Z"
+        "updatedAt": "2026-12-09T13:02:00.377Z"
     },
     {
         "path": "test/docs.test.js",
@@ -4148,6 +4148,16 @@
         "calls": [],
         "risks": [],
         "updatedAt": "2026-06-06T09:13:12.358Z"
+    },
+    {
+        "path": "test/freshness-noise.test.js",
+        "roleSummary": "Automated test coverage for CLI behavior.",
+        "exports": [],
+        "keySymbols": [],
+        "imports": [],
+        "calls": [],
+        "risks": [],
+        "updatedAt": "2026-12-09T13:03:22.369Z"
     },
     {
         "path": "test/helpers.js",

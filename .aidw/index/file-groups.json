@@ -103,7 +103,7 @@
     },
     {
         "path": "test",
-        "fileCount": 8,
+        "fileCount": 9,
         "summary": "Automated tests and regression coverage.",
         "keyFiles": [
             "test/cli-surface.test.js",

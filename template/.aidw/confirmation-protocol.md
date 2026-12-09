@@ -6,6 +6,10 @@ The protocol is still enforced internally. Default external output is compact.
 
 `INTAKE` -> `CLASSIFY` -> (`CLARIFY`)? -> `TASK_DRAFT` -> `TASK_CONFIRM` -> `IMPLEMENT` -> `TESTS_CONFIRM` -> (`RUN_TESTS`)? -> `AC_REPORT` -> `DONE`
 
+## Authorization continuity
+
+Explicit authorization already given for the same task and unchanged scope satisfies the conversational confirmation step. Do not ask the user to repeat it when resuming. This does not create, renew or bypass a runtime gate token, test approval, capability opt-in or host permission. Ask again when scope or required authority changes.
+
 ## Hard Gates
 
 1. Before `TASK_CONFIRM`: do not modify files and do not run commands.

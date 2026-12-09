@@ -92,3 +92,13 @@ rck metrics
 ```
 
 Use `rck <command> --help` for command-specific options.
+
+## Working with shared knowledge and task runners
+
+Use this package for bounded **repository** context and verification framing. Keep cross-project decisions in the owning knowledge system (for example Obsidian); keep scheduling, chat dispatch and delivery notifications in the task runner. Do not duplicate their ledgers here.
+
+Start with `rck context brief`, inspect the relevant task/workset, and expand only when needed. On resume, inspect existing outputs and verification before repeating work. Existing explicit authorization can be reused for unchanged scope; runtime gate tokens, capability opt-ins and host permissions still apply.
+
+The repository index and freshness walk exclude `.local`, `playwright-report` and `test-results` directories, alongside existing build/dependency exclusions. This prevents private task runtime files and browser reports from inflating context or invalidating scans. It does not delete those files or implement a general secrets filter.
+
+After upgrading, run `rck scan` to refresh generated context, then `rck scan --check` and `rck check --strict`. Existing agent files are not silently overwritten; review template changes before explicitly using `rck init --force --update-agent-files`.
