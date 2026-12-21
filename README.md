@@ -129,3 +129,7 @@ Context hashes include nested values and preserve array order. The internal brie
 ## License
 
 Original material covered by this repository is licensed under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). Third-party materials retain their own terms. See [LICENSING.md](LICENSING.md) for scope and earlier-release information.
+
+## Node.js development environment
+
+Use Node.js 24 LTS for local development and CI; `.nvmrc` selects the major version. The published CLI retains its existing consumer runtime compatibility; this change standardizes the contributor environment.
