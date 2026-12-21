@@ -2,7 +2,7 @@
 
 Compact deterministic repository runtime for AI coding agents.
 
-[npm package](https://www.npmjs.com/package/repo-context-kit) · [GitHub](https://github.com/wilsonnnnnd/repo-context-kit)
+[npm package](https://www.npmjs.com/package/repo-context-kit) Â· [GitHub](https://github.com/wilsonnnnnd/repo-context-kit)
 
 repo-context-kit is MCP-native first: MCP transport + runtime/v1 JSON state + minimal CLI fallback.
 
@@ -125,3 +125,7 @@ After upgrading, run `rck scan` to refresh generated context, then `rck scan --c
 `rck context workset <taskId>` and `rck.context.workset` rank the indexed files using the task title and facts, with explicit file paths preferred. They return bounded candidates, not a guarantee of complete dependency coverage; no task match returns an empty file list. CLI task worksets include the saved task facts so resuming agents can inspect the goal and acceptance criteria. Required checks describe what to run, not evidence that tests passed.
 
 Context hashes include nested values and preserve array order. The internal brief-cache helper uses content fingerprints (including package metadata, canonical rules and runtime state), scopes paths to the selected repository, and invalidates older cache headers. This does not automatically refresh generated scan artifacts: run `rck scan --check` and explicitly refresh stale context.
+
+## License
+
+Original material covered by this repository is licensed under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). Third-party materials retain their own terms. See [LICENSING.md](LICENSING.md) for scope and earlier-release information.
