@@ -1,5 +1,12 @@
 # repo-context-kit
 
+## 1.10.1
+
+### Patch Changes
+
+- Distribute original material under MIT + NO CLAUDE (MITNC-1.0), with npm metadata pointing to the bundled LICENSE.
+- Include LICENSING.md and this changelog in the npm package to document third-party exclusions and earlier-release licensing. No runtime behavior changes.
+
 ## 1.10.0
 
 ### Minor Changes
